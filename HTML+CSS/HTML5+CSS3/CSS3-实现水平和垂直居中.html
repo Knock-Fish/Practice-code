@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    .father{
+        position: relative;
+        width: 400px;
+        height: 400px;
+        background-color: blue;
+    }
+    .son{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 150px;
+        height: 150px;
+        background-color: red;
+        /* 实现水平居中 */
+        transform: translate(-50%,-50%);
+    }
+</style>
+<body>
+<div class="father">
+    <div class="son"></div>
+</div>
+</body>
+</html>

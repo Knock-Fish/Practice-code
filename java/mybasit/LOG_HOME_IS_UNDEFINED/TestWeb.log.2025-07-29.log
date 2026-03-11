@@ -1,0 +1,45 @@
+2025-07-29 13:54:56.441 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-07-29 13:54:56.465 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 13:54:56.465 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 13:54:56.465 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 13:54:56.465 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 13:54:56.573 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-07-29 13:54:57.262 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 540206885.
+2025-07-29 13:54:57.267 [main] DEBUG book.selectBookAll - ==>  Preparing: select * from book;
+2025-07-29 13:54:57.315 [main] DEBUG book.selectBookAll - ==> Parameters: 
+2025-07-29 13:54:57.358 [main] DEBUG book.selectBookAll - <==      Total: 2
+2025-07-29 14:01:51.116 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-07-29 14:01:51.141 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 14:01:51.141 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 14:01:51.141 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 14:01:51.142 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 14:01:51.245 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-07-29 14:01:52.035 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 1677921169.
+2025-07-29 14:01:52.041 [main] DEBUG book.selectBookAll - ==>  Preparing: select id, title, price, publication_time from book;
+2025-07-29 14:01:52.108 [main] DEBUG book.selectBookAll - ==> Parameters: 
+2025-07-29 14:01:52.166 [main] DEBUG book.selectBookAll - <==      Total: 2
+2025-07-29 15:01:50.242 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-07-29 15:01:50.261 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:01:50.262 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:01:50.262 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:01:50.262 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:06.273 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-07-29 15:02:06.295 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:06.296 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:06.296 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:06.296 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:06.411 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-07-29 15:02:07.335 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 943659381.
+2025-07-29 15:02:07.339 [main] DEBUG book.selectBookAll - ==>  Preparing: select id, title, price, publication_time from book;
+2025-07-29 15:02:07.398 [main] DEBUG book.selectBookAll - ==> Parameters: 
+2025-07-29 15:02:07.485 [main] DEBUG book.selectBookAll - <==      Total: 2
+2025-07-29 15:02:58.369 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-07-29 15:02:58.393 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:58.394 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:58.394 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:58.394 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-07-29 15:02:58.502 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-07-29 15:02:59.147 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 943659381.
+2025-07-29 15:02:59.153 [main] DEBUG book2.selectBookAll - ==>  Preparing: select id, title, price, publication_time from book;
+2025-07-29 15:02:59.219 [main] DEBUG book2.selectBookAll - ==> Parameters: 
+2025-07-29 15:02:59.270 [main] DEBUG book2.selectBookAll - <==      Total: 2

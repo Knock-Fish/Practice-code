@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            line-height: 100px;
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <div>123</div>
+    <div>456</div>
+    <script>
+        let divs = document.querySelectorAll('div');
+        // event 就是一个事件对象，写到侦听函数的小括号里面，当形参来看
+        // 事件对象可以自己命名，比如event、evt、e
+        divs[0].onclick = function(event) {     // 传统注册方式
+            console.log(event);
+        };
+        divs[1].addEventListener('click',function(e) {  // addEventListener注册方式
+            console.log(e);
+        });
+    </script>
+</body>
+</html>
+
+
+
+

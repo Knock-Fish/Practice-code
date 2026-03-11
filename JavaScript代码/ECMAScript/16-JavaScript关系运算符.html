@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>16-JavaScript关系运算符</title>
+    <script>
+        // let res = 10 != 5;
+        // let res = 1 > true;
+        // let res = 1 > NaN;
+        // let res = 'ac' > 'ab';
+        // let res = 1 == 1;
+        // 在实际开发中，千万不要通过==来判断某一个数据是否是NaN
+        // isNaN()
+        // let res = NaN == NaN;
+        // let res = isNaN(1);
+        // let res = 1 == '1';
+        // == 只会判断数值是否相等，但是===不仅会判断数值是否相等，还会判断数据类型是否相同；
+        // let res = 1 === '1';
+        // 不能够利用关系运算符来判断区间
+        // let res = 10 > 5 > 1;
+        // let res = 10 == 10 > 0;
+        // console.log(res);
+        j = 0;
+        for (let i = 0; i < 100;i++){
+            i += j;
+            console.log(j);
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.什么是关系运算符？
+> < >= <= == != === !==
+2.关系运算符的返回值：
+true 、 false
+如果关系成立，那么返回true
+如果关系不成立，就返回false
+3.注意点：
+3.1 对于非数值类型的数据，会先转换为数值类型，然后再进行判断；
+3.2 对于关系运算符，任何数据和NaN比较，都会返回false；
+3.3 如果比较的是字符串，那么是直接比较字符对应的Unicode编码；
+4.关系运算符的优先级和结合性
+关系运算符的结合性是左结合（从左往右计算）
+> < >= <= 优先级大于 == != === !==
+-->

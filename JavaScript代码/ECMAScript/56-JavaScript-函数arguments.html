@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>56-JavaScript-函数arguments</title>
+    <script>
+        // 1.因为console.log()；也是通过()来调用的，说明log也是一个函数；
+        // 2.log函数特点：可以接收一个或者多个参数
+        // 3.为什么log函数可以接收一个或者多个参数呢？
+        // 内部的实现原理时调用了arguments
+        // 4.arguments的作用：将传入的所有参数保存到一个伪数组中
+        // console.log(1);
+        // console.log(1, 'a');
+        // console.log(1, 'a',  null);
+        /*function getSum(a, b, c) {
+            let res = a + b + c;
+            return res;
+        }
+        let res = getSum(10, 20, 30);
+        console.log(res);*/
+        function getSum() {
+            // console.log(arguments[0]);
+            // console.log(arguments[1]);
+            let sum = 0;
+            for (let i = 0; i < arguments.length; i++) { // 10 20 30
+                // console.log(arguments[i]);
+                sum += arguments[i];  // sum = 0 + 10 = 10  sum = 10 + 20 = 30 sum = 30 + 30 = 60
+            }
+            return sum;
+        }
+        let res = getSum(10, 20, 30, 40);
+        console.log(res);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

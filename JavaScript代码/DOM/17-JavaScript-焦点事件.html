@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>17-JavaScript-焦点事件</title>
+    <script src="js/axios.js"></script>
+</head>
+<body>
+<input type="text">
+<script>
+    let oInput = document.querySelector('input');
+    // 1.监听input获取焦点事件
+    /*oInput.onfocus = function () {
+        console.log('获取到了焦点');
+    }*/
+
+    // 2.监听input失去焦点事件
+    /*oInput.onblur = function () {
+        console.log('失去了焦点');
+    }*/
+
+    // 3.监听input内容变化
+    // onchange事件只有在失去焦点之后才能够获取到表单控件中输入的内容；
+    /*oInput.onchange = function () {
+        console.log(this.value);
+    }*/
+
+    // 4.监听input内容实时变化
+    oInput.oninput = function () {
+        console.log(this.value);
+    }
+
+</script>
+</body>
+</html>

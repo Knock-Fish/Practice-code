@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>当前sum求和的值是：{{sum}}</h1>
+        <select v-model.number="n">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+        <button @click="sum += n">+</button> 
+        <button @click="sum -= n">-</button>
+        <button @click="obb">sum是奇数加1</button> 
+        <button @click="waitAbb">等一下加</button> 
+    </div>
+
+    <script>
+        new Vue({
+            el:'#app',
+            data:{
+                sum: 0,
+                n:1
+            },
+            methods: {
+                obb(){
+                    if(this.sum % 2){
+                        this.sum += this.n
+                    }
+                },
+                waitAbb(){
+                    setTimeout(()=>{
+                        this.sum += this.n
+                    },1000)
+                }
+            },
+        });
+    </script>
+</body>
+</html>

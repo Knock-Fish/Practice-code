@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>27-JavaScript-if语句练习2</title>
+    <script>
+        /*
+        需求：有三个变量a，b，c，要求按照升序之后进行输出
+        * */
+        let a = 5, b = 3, c = 4, temp;
+        if (a > b) {    // a = 3; b = 5;
+            temp = a;
+            a = b;
+            b = temp;
+        }
+        if (a > c) {    // a = 3; b = 5; c = 4;
+            temp = a;
+            a = c;
+            c = temp;
+        }
+        if (b > c) {    // a = 3; b = 4; c = 5;
+            temp = b;
+            b = c;
+            c = temp;
+        }
+
+        console.log(a, b, c) // 3, 4, 5
+    </script>
+</head>
+<body>
+
+</body>
+</html>

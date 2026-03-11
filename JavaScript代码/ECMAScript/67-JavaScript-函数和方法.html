@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>67-JavaScript-函数和方法</title>
+    <script>
+        /*
+        1.什么是函数？什么是方法？
+        函数就是没有和其他的类显示的绑定在一起，我们称之为函数；
+        方法就是显示的和其他的类绑定在一起，我们称之为方法；
+
+        2.函数和方法的区别：
+        2.1 函数是可以直接通过函数名称的方式直接调用，但是方法必须通过对象来调用；
+        2.2 函数内部的this指向的是window全局对象，然后对象中方法内部的this指向的是当前调用方式的那个对象；
+
+        this就是谁调用了当前的函数或者方法，那么当前的this就是谁；
+        * */
+
+        function say() {
+            console.log('hello world');
+            console.log(this);
+        }
+        // say();
+        window.say();
+
+        let obj = {
+            name: 'zs',
+            test: function () {
+                console.log('hi');
+                console.log(this);
+            }
+        };
+        obj.test();
+    </script>
+</head>
+<body>
+
+</body>
+</html>

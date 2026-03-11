@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>75-JavaScript-对象的增删改查</title>
+    <script>
+        class Person {}
+        let person = new Person();
+
+        // 增加
+        person.name = 'zs';
+        person.say = function () {
+            console.log('hello world');
+        };
+        person['age'] = 33;
+        person['test'] = function () {
+            console.log('test');
+        };
+        console.log(person);
+
+        // 删除
+        /*delete person.name;
+        delete person.say;
+        delete person['age'];
+        console.log(person);*/
+
+        // 修改
+        person.name = 'ls';
+        person['age'] = 44;
+        person.say = function () {
+            console.log('hi');
+        };
+        console.log(person);
+
+        // 查询
+        console.log(person.name);
+        console.log(person['age']);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

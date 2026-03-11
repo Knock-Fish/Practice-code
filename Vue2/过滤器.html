@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <!-- 在插值语法中通过“管道符”调用 str 过滤器，对 n 的值进行格式化 -->
+        <h2>{{n | str}}</h2>    <!--格式化后的插值为 “你好”-->  
+        <!-- 在 v-bind 中通过“管道符”调用 formatId 过滤器，对 rawId 的值进行格式化 -->
+        <h2 v-bind:id="rawId | formatId"></h2>  <!--格式化后的id为demo-->  
+    </div>
+<script src="./vuejs/vue.js"></script>
+<script>
+    // 定义全局过滤器
+    const str = Vue.filter('str',function(){
+        return '你好'
+    })
+    new Vue({
+        el:'#app',
+        data:{
+            n:'999',
+            rawId:'test'
+        },
+        filters:{
+            num(){
+                return '123'
+            },
+            formatId(){
+                return 'demo'
+            },
+            str
+        }
+    });
+</script>
+</body>
+</html>

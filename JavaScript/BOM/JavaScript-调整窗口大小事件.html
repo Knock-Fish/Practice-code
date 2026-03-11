@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    div{
+        width: 150px;
+        height: 150px;
+        background-color: blue;
+    }
+</style>
+<body>
+<div></div>
+    <script>
+        let div = document.querySelector('div');
+        window.addEventListener('resize',function () {
+            console.log('窗口的宽度：',window.innerWidth);
+            // 当窗口的宽度小于600时隐藏盒子
+            if(window.innerWidth <= 600){
+                div.style.display = 'none'
+            }else{
+                div.style.display = 'block'
+            }
+        })
+    </script>
+</body>
+</html>

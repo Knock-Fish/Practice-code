@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // filter()筛选数组
+        let arr = [3, 90, 47, 20, 10];
+        let newArr = arr.filter(function(value){
+            return value % 2 === 0;     // 筛选出数组所有的偶数
+        });
+        console.log(newArr);    // [90, 20, 10]
+
+
+        // // filter()筛选数组
+        // let arr = [3, 90, 47, 20, 10];
+        // let newArr = arr.filter(function(){
+        //     return arr;
+        // });
+        // console.log(newArr);
+    </script>
+</body>
+</html>

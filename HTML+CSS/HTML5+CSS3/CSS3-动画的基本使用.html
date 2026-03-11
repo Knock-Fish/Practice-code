@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /*定义动画*/
+        @keyframes m {
+            0%{
+                transform: translate(0px);
+            }
+            100%{
+                transform: translate(500px);
+            }
+        }
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            /*调用动画*/
+            animation-name: m;  /*动画名称*/
+            animation-duration: 1s; /*持续时间*/
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

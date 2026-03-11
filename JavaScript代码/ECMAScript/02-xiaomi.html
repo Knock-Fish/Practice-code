@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>02-xiaomi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .banner {
+            width: 1240px;
+            height: 460px;
+            margin: 100px auto;
+            display: flex;
+            position: relative;
+        }
+        .banner-left {
+            flex: 1;
+            background-color: rgba(255,255,255,0.3);
+            padding: 20px 0;
+            box-sizing: border-box;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+        }
+        .banner-left>li {
+            flex: 1;
+            padding: 0 30px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+        }
+        .banner-left>li:hover {
+            background-color: orange;
+        }
+        .banner-right {
+            flex: 4;
+        }
+        .banner>ol {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            left: 0;
+            top: 0;
+            list-style: none;
+            z-index: -1;
+        }
+        .banner>ol>li {
+            width: 100%;
+            height: 100%;
+        }
+        .banner>ol>li>img {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+<div class="banner">
+    <ul class="banner-left">
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+        <li><span>手机</span> > </li>
+    </ul>
+    <div class="banner-right"></div>
+    <ol>
+        <li><img src="https://cdn.cnbj1.fds.api.mi-img.com/mi-mall/485756314f3e3f870d298db61339b891.jpg?thumb=1&w=1226&h=460&f=webp&q=90" alt=""></li>
+    </ol>
+</div>
+</body>
+</html>
+
+<!--
+div.类名名称   tab
+ctrl+ D 快速复制
+alt + shift
+-->

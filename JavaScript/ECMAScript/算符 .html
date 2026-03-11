@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let arr = [2, 11, 7, 15]
+    var twoSum = function (numbers, target) {
+        let mm = [];
+        for (let i = 0; i < numbers.length; i++) {
+            for (let j = i + 1; j < numbers.length; j++) {
+                if (numbers[i] + numbers[j] == target) {
+                    mm.push(i, j)
+                }
+            }
+        }
+        console.log(mm)
+    };
+    twoSum(arr, 9)
+</script>
+
+</html>

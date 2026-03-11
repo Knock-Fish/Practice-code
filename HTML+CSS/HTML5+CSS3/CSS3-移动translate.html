@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div:first-child{
+             width: 200px;
+             height: 200px;
+             background-color: blue;
+           /*1、transform: (x,y); 同时移动x和y轴*/
+            /*transform: translate(30px,30px);*/
+           /*2、只移动x轴（两种写法）*/
+            /*transform: translate(100px,0);*/
+            transform: translateX(100px);
+           /*3、只移动y轴（两种写法）*/
+            /*transform: translate(0,100px);*/
+            /*transform: translateY(100px);*/
+         }
+        div:last-child{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    <div></div>
+</body>
+</html>

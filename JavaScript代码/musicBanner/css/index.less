@@ -1,0 +1,33 @@
+.swiper-container {
+  width: 690/100rem;
+  height: 266/100rem;
+  background-color: red;
+  border-radius: 15/100rem;
+  position: relative;
+  .swiper-pagination {
+    .my-bullet {
+      display: inline-block;
+      width: 14/100rem;
+      height: 14/100rem;
+      border-radius: 50%;
+      background-color: rgba(255,255,255,0.5);
+      margin: 0 3/100rem;
+    }
+    .my-bullet-active {
+      background-color: green;
+    }
+  }
+  .swiper-wrapper {
+    .swiper-slide {
+      span {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        padding: 5/100rem 10/100rem;
+        background-color: skyblue;
+        border-top-left-radius: 20/100rem;
+        font-size: 26/100rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin: -100px -100px;
+        }
+        table{
+            width: 200px;
+            height: 200px;
+        }
+        table,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <table>
+        <thead>
+        <tr>
+            <th>
+                <input type="checkbox" id="j_cbAll">
+            </th>
+            <th>手机</th>
+            <th>价格</th>
+        </tr>
+        </thead>
+        <tbody id="j_tb">
+        <tr>
+            <td>
+                <input type="checkbox">
+            </td>
+            <td>华为</td>
+            <td>8000</td>
+        </tr>
+        <tr>
+            <td>
+                <input type="checkbox">
+            </td>
+            <td>小米</td>
+            <td>7800</td>
+        </tr>
+        <tr>
+            <td>
+                <input type="checkbox">
+            </td>
+            <td>苹果</td>
+            <td>10000</td>
+        </tr>
+        <tr>
+            <td>
+                <input type="checkbox">
+            </td>
+            <td>诺基亚</td>
+            <td>10</td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<script>
+    let j_cbAll = document.getElementById('j_cbAll');
+    let j_tbs = document.getElementById('j_tb').getElementsByTagName('input');
+    j_cbAll.onclick = function () {
+        for(let i = 0; i < j_tbs.length; i++){
+            j_tbs[i].checked = this.checked;
+        }
+    };
+
+    for(let i = 0; i < j_tbs.length; i++){
+        j_tbs[i].onclick = function () {
+            let flag = true;
+            for(let i = 0; i < j_tbs.length; i++){
+                if(!j_tbs[i].checked){
+                    flag = false;
+                    break;
+                }
+            }
+            j_cbAll.checked = flag;
+        }
+    }
+</script>
+</body>
+</html>

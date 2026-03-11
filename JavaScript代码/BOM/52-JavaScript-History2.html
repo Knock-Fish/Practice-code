@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>52-JavaScript-History</title>
+</head>
+<body>
+<h2>我是第2222个界面</h2>
+<button id="btn1">后退</button>
+<script>
+    // History:   代表浏览器的历史信息, 通过History来实现刷新/上一步/下一步
+    let btn1 = document.querySelector('#btn1');
+    btn1.onclick = function () {
+        // window.history.back();
+        window.history.go(-1);
+    }
+</script>
+</body>
+</html>

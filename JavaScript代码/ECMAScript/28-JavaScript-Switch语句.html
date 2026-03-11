@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>28-JavaScript-Switch语句</title>
+    <script>
+        let day = 2;
+        switch (day) {
+            case 1:
+                alert("星期一");
+                break;
+            case 2:
+                alert("星期二");
+                break;
+            default:
+                alert('other');
+                break;
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.switch语句格式：
+switch (表达式) {
+    case 值1:
+        语句A；
+        break；
+    case 值2:
+        语句A；
+        break；
+    ... ...
+    default:
+        前面所有case都不满足执行语句；
+        break;
+}
+2.特点：
+会自上而下依次判断每一个case是否和条件表达式的结果相等，
+如果相等就执行对应case后面的代码，如果前面的case都不满足，
+那么就会执行default后面的代码；
+并且所有的case和default只有一个会被执行，并且只会执行一次；
+-->

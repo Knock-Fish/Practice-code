@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div,
+        p{
+            width: 300px;
+            height: 30px;
+            line-height: 30px;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+<body>
+    <button>显示当前系统时间</button>
+    <div>某个时间</div>
+    <p>标签</p>
+    <script>
+        // innerText和innerHTML是可读写的，可以获取元素里面的内容
+
+        //获取元素
+        let btn = document.querySelector('button');
+        let oDiv = document.querySelector('div');
+        let oP = document.querySelector('p');
+
+        //注册事件
+        btn.onclick = function () {
+            oDiv.innerText = getDate();
+        };
+        oP.innerText = '修改内容';
+        function getDate() {
+            let date = new Date();
+            let year = date.getFullYear();
+            let month = date.getMonth();
+            let dates = date.getDate();
+            let arr = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+            let day = date.getDay();
+            return '今天是:' + year + '年' + month + '月' + dates + '日' + arr[day];
+        }
+    </script>
+</body>
+</html>
+

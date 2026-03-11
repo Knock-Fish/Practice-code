@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <div>我是div</div>
+    <span>我是span</span>
+    <script>
+        let div = document.querySelector('div');
+        let span = document.querySelector('span');
+        // nextElementSibling获取下一个兄弟节点的元素节点
+        console.log(div.nextElementSibling);
+        // previousElementSibling获取上一个兄弟节点的元素节点
+        console.log(span.previousElementSibling);
+
+        // 解决兼容性问题
+        function getNextElementSibling(element) {
+            let el = element;
+            while (el = el.nextSibling){
+                if (el.nodeType == 1) {
+                    return el;
+                }
+            }
+            return null;
+        }
+        
+    </script>
+</body>
+
+
+
+<!-- // nextSibling获取下一个兄弟节点 包含元素节点、文本节点
+console.log(div.nextSibling);
+// previousSibling获取上一个兄弟节点 包含元素节点、文本节点
+console.log(div.previousSibling); -->
+
+<!-- let div = document.querySelector('div');
+let span = document.querySelector('span');
+// nextElementSibling获取下一个兄弟节点的元素节点
+console.log(div.nextElementSibling);
+// previousElementSibling获取上一个兄弟节点的元素节点
+console.log(span.previousElementSibling);
+
+
+
+</html>

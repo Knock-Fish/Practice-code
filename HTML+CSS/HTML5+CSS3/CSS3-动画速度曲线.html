@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    div{
+        font-size: 20px;
+        width: 0;
+        height: 30px;
+        background-color: skyblue;
+        white-space: nowrap;    /*文字强制一行显示*/
+        overflow: hidden;
+        /*steps 是分（写的参数）步来完成动画 使用steps*/
+        /*animation-timing-function:steps();*/
+        animation: w 2s steps(10) forwards;
+    }
+    @keyframes w {
+        0%{
+            width: 0;
+        }
+        100%{
+            width: 200px;
+        }
+    }
+</style>
+<body>
+    <div>一二三四五六七八九十</div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <script>
+        // 传统的注册事件
+        /*window.onload = function () {
+            let btn = document.querySelector('button');
+            btn.addEventListener('click',function () {
+                alert('点击')
+            })
+        }*/
+
+        // 点击按钮弹出
+        window.addEventListener ('load',function () {
+            let btn = document.querySelector('button');
+            btn.addEventListener('click', function () {
+                alert('点击')
+            })
+        });
+        // 进入页面弹出
+        window.addEventListener('load',function () {
+            alert('弹窗')
+        })
+
+    </script>
+    <button>点击</button>
+</body>
+</html>

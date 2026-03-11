@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>33-JavaScript-while练习1</title>
+    <script>
+        /*
+        需求：打印1~100之间 7 的倍数，并且统计个数
+        * */
+        let num = 1;
+        let count = 0;
+        while (num <= 100) {
+            if (num % 7 === 0) {
+                console.log(num); // 7 14 21
+                count++; // 1 2 3
+            }
+            num++;
+        }
+        console.log(count);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

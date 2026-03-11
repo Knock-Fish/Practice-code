@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>61-JavaScript-百度登录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        p {
+            width: 100%;
+            text-align: center;
+            background-color: skyblue;
+        }
+        .mask {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            display: none;
+        }
+        .login {
+            width: 400px;
+            height: 300px;
+            background-color: purple;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            margin-top: -150px;
+            margin-left: -200px;
+            display: none;
+        }
+        .login>span {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            right: 0;
+            top: 0;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+<p>打开登录窗口</p>
+<div class="mask"></div>
+<div class="login">
+    <span></span>
+</div>
+<script>
+    let oP = document.querySelector('p');
+    let mask = document.querySelector('.mask');
+    let login = document.querySelector('.login');
+    let oSpan = document.querySelector('span');
+    oP.onclick = function () {
+        mask.style.display = 'block';
+        login.style.display = 'block';
+    };
+    oSpan.onclick = function () {
+        mask.style.display = 'none';
+        login.style.display = 'none';
+    };
+    login.onmousedown = function (e) {
+        /*console.log(e.pageX, e.pageY);
+        console.log(login.offsetLeft, login.offsetHeight);*/
+        // 1.获取当前点击得位置距离盒子左侧和上侧得距离
+        let x = e.pageX - login.offsetLeft;
+        let y = e.pageY - login.offsetTop;
+        login.onmousemove = function (e) {
+            console.log(e.pageX, e.pageY);
+            // 2.获取移动之后盒子距离浏览器窗口得间距
+            let offsetX = e.pageX - x;
+            let offsetY = e.pageY - y;
+            login.style.left = offsetX + 'px';
+            login.style.top = offsetY + 'px';
+            login.style.marginLeft = '0px';
+            login.style.marginTop = '0px';
+        }
+    };
+    login.onmouseup = function () {
+        login.onmousemove = null;
+    }
+</script>
+</body>
+</html>

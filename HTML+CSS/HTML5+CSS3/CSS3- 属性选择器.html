@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        .one input[value]{      /*元素[属性名]*/
+            color: red;
+        }
+        .two input[type=text]{    /*元素[属性名='属性值']*/
+            color: blue;
+        }
+        .three div[class^=icon]{  /*元素[属性名^='属性值名开头']*/
+            color: lime;
+        }
+        .four div[class$=wz]{    /*元素[属性名^='属性值名结尾']*/
+            color: deeppink;
+        }
+        .five div[class*=b]{    /*元素[属性名*='匹配的元素名']*/
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+    <!-- 元素[属性名]-->
+        <input type="text" value="请输入用户名">
+        <input type="text">
+    </div>
+--------------------------------------------------------------------------
+    <div class="two">
+    <!-- 元素[属性名='属性值']-->
+        <input type="text" value="请输入用户名">
+        <input type="password">
+    </div>
+--------------------------------------------------------------------------
+    <div class="three">
+    <!-- 属性选择器可以选择属性值开头的某些元素-->
+    <!--元素[属性名^='属性值名开头']-->
+        <div class="icon1">图标1</div>
+        <div class="icon2">图标2</div>
+        <div class="icon3">图标3</div>
+        <div class="icon4">图标4</div>
+    </div>
+---------------------------------------------------------------------------
+    <div class="four">
+    <!-- 属性选择器可以选择属性值结尾的某些元素-->
+    <!--元素[属性名^='属性值名结尾']-->
+        <div class="text1-wz">文字</div>
+        <div class="text2-wz">文字</div>
+        <div class="text3-yy">语言</div>
+    </div>
+----------------------------------------------------------------------------
+    <!-- 属性选择器可以选择属性值匹配的某些元素-->
+    <!-- 元素[属性名*='匹配的元素名']-->
+    <div class="five">
+        <div class="X_box">盒子</div>
+        <div class="oBox">盒子</div>
+        <div class="box_O">盒子</div>
+    </div>
+</body>
+</html>
+
+

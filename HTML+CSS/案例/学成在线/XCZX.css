@@ -1,0 +1,425 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+/*同调用*/
+
+/*版心宽度*/
+.w{
+    width: 1250px;
+    margin: auto;
+}
+body{
+    background-color: #f3f5f7;
+    height: 3000px;
+}
+/*头部导航栏*/
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.header{
+    margin: 30px auto;
+    height: 42px;
+}
+/*logo*/
+.logo{
+    float: left;
+    width: 185px;
+    height: 42px;
+}
+/*导航标签*/
+.nav{
+    float: left;
+    margin-left: 70px;
+}
+.nav ul li{
+    float: left;
+    margin: 0 15px;
+}
+.nav ul li a{
+    display: block;
+    height: 42px;
+    padding: 0 10px;
+    line-height: 42px;
+    font-size: 18px;
+    color: #050505;
+}
+.nav ul li a:hover{
+    color: #00a4ff;
+    border-bottom: 2px solid #00a4ff;
+}
+/*搜索框*/
+.search{
+    float: left;
+    width: 438px;
+    height: 40px;
+    margin-left: 70px;
+}
+.search input{
+    float: left;
+    width: 372px;
+    height: 40px;
+    border: 1px solid #00a4ff;
+    border-right: 0;
+    color: #bfbfbf;
+    font-size: 14px;
+    padding-left: 15px;
+    outline: none;
+}
+.search button{
+    float: left;
+    width: 50px;
+    height: 42px;
+    border: 0;
+    background: url("images/fa-search.png");
+}
+/*用户名和头像*/
+.user{
+    float: right;
+    line-height: 42px;
+    margin-right: 35px;
+    color: #666;
+}
+.user img{
+   vertical-align: middle;
+}
+/*头部区域*/
+.banner{
+    height: 420px;
+    background-color: #1c036c;
+}
+.banner .w{
+    height: 420px;
+    background: url("images/banner2.png") no-repeat top center;
+}
+/*左边导航栏*/
+.tabs{
+    float: left;
+    width: 190px;
+    height: 420px;
+}
+.tabs ul li a{
+    padding-left: 20px;
+    line-height: 46px;
+    font-size: 12px;
+    color: #ffffff;
+}
+.tabs ul{
+    width: 190px;
+    height: 420px;
+    background-color: rgba(0,0,0,.3);
+}
+.tabs ul li a span{
+    float: right;
+    margin-right: 15px;
+}
+.tabs ul li a:hover{
+    color: #00a4ff;
+}
+/*右边课程表*/
+.class_table{
+    float: right;
+    width: 228px;
+    height: 300px;
+    margin-top: 50px;
+    background-color: #ffffff;
+}
+.box_head h2{
+    color: white;
+    line-height: 48px;
+    text-align: center;
+    background-color: #9bceea;
+}
+.box_body{
+    margin: 0 20px;
+    width: 190px;
+}
+.box_body ul li{
+    padding: 13px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+.box_body ul li a{
+    display: block;
+    height: 35px;
+
+}
+.box_body ul li a h4{
+    color: #4e4e4e;
+}
+.box_body ul li a span{
+    color: #ababab;
+    font-size: 13px;
+}
+.box_floor{
+    margin: 10px auto ;
+    width: 200px;
+    height: 41px;
+    text-align: center;
+    line-height: 41px;
+    color: #00a4ff;
+    font-weight: bold;
+    border: 2px solid #00a4ff;
+}
+/*精品推荐选项卡*/
+.fine_works{
+    margin: 8px auto;
+    height: 60px;
+    background-color: #FFFFFF;
+    box-shadow: 3px 3px 5px 5px rgba(0,0,0,.1);
+}
+.works_head{
+    float: left;
+    width: 132px;
+    height: 60px;
+    text-align: center;
+    font-weight: bold;
+    color: #00a4ff;
+    line-height: 60px;
+}
+.works_body ul li{
+    float: left;
+    margin: 20px auto;
+}
+.works_body ul li a{
+    padding: 0 30px;
+    color: #454545;
+    border-left: 1px solid #bfbfbf;
+}
+.works_floor{
+    float: right;
+    padding-right: 40px;
+ }
+.works_floor a{
+    font-size: 15px;
+    line-height: 60px;
+    color: #00a4ff;
+}
+/*精品推荐视图*/
+.J li{
+    margin: 0 21px 21px 0;
+}
+/*视图*/
+.video_works{
+    height: 631px;
+    margin-top: 30px;
+}
+.video_head{
+    height: 50px;
+}
+.video_head .left{
+    float: left;
+    color: #494949;
+}
+.video_head a{
+    float: right;
+    font-size: 14px;
+    padding-right: 40px;
+    line-height: 50px;
+    color: #a5a5a5;
+}
+.video_body ul{
+    width: 1270px;
+}
+.video_body ul li{
+    position: relative;
+    float: left;
+    width: 233px;
+    height: 270px;
+    background-color: white;
+}
+
+.video_body ul li a > img{
+    width: 100%;
+}
+.video_body ul li a em{
+    position: absolute;
+    top: 5px;
+    right: -4px;
+}
+.video_body ul li a p{
+    font-size: 15px;
+    height: 55px;
+    padding: 20px 20px 0 20px;
+    color: #050505;
+}
+.video_body ul li a .info{
+    font-size: 13px;
+    margin-left: 20px;
+
+}
+.video_body ul li a .info .left{
+    color: #ff7c2d;
+}
+.video_body ul li a .info .right{
+    color: #999999;
+}
+
+/*编程入门，数据分析师，机器学习工程师，前端开发工程师*/
+/*头部导航*/
+/*编程入门*/
+.box1{
+    height: 442px;
+    margin-top: 5px;
+}
+/*数据分析师*/
+.box2{
+    height: 442px;
+    margin-top: 30px;
+}
+.head_nav{
+    height: 50px;
+    margin: 0 auto;
+}
+.head_nav .left{
+    float: left;
+    color: #494949;
+}
+.head_nav .right{
+    float: right;
+    font-size: 14px;
+    padding-right: 40px;
+    line-height: 50px;
+    color: #a5a5a5;
+}
+.head_nav .head_ul{
+    float: right;
+    height: 50px;
+    margin-right: 300px;
+}
+.head_ul ul li{
+    float: left;
+    padding: 0 40px;
+}
+.head_ul ul li a{
+    font-size: 16px;
+    line-height: 50px;
+    color: #a5a5a5;
+}
+.head_ul ul li a:hover{
+    color: #00a4ff;
+}
+
+
+/*编程入门，数据分析师*/
+/*视图区域*/
+.m li{
+    margin: 21px 0 0 21px;
+}
+/*左背景*/
+.image{
+    float: left;
+    width: 233px;
+    height: 400px;
+}
+/*编程入门左背景*/
+.image_one{
+    background-image: url("images/bj1-1.png");
+}
+/*数据分析师左背景*/
+.image_two{
+    background-image: url("images/bj2-2.png");
+}
+/*左背景文字*/
+.body_left .text{
+    padding-top: 40px;
+    padding-bottom: 15px;
+}
+.body_left h3{
+    padding-left: 30px;
+    color: #FFFFFF;
+}
+
+.body_left .symbol{
+    float: left;
+    padding-left: 30px;
+    margin-top: 50px;
+    writing-mode: vertical-lr;
+    letter-spacing: 3px;
+    color: #FFFFFF;
+}
+.body_left ul li{
+    float: left;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 48px;
+}
+.sel .bj{
+    width: 996px;
+    margin-left: 21px;
+}
+.box3{
+    height: 330px;
+    margin-top: 30px;
+}
+.box4{
+    height: 330px;
+    margin-top: 20px;
+}
+/*底部*/
+.floor{
+    height: 400px;
+    margin-top: 30px;
+    background-color: white;
+}
+.floor_2{
+    width: 1200px;
+    height: 370px;
+    padding-top: 20px;
+}
+.body_floor{
+    float: left;
+    width: 505px;
+    height: 370px;
+}
+.body_floor img{
+    padding-top: 30px;
+}
+.body_floor p{
+    padding-top: 5px;
+    color: #666666;
+    font-size: 14px;
+    background-color: #fff;
+}
+.body_floor .test{
+    padding-top: 20px;
+}
+.floor .app{
+    width: 120px;
+    height: 35px;
+    margin-top: 15px;
+    border: 3px solid #00a4ff;
+    text-align: center;
+    line-height: 35px;
+    color: #00a4ff;
+}
+.floor .lis_dt{
+    float: right;
+    height: 340px;
+    margin: 25px 0 0 150px ;
+}
+.floor dl{
+    float: right;
+}
+.floor dl dt{
+    padding-top: 5px;
+}
+.floor dl dt a{
+    color: #333333;
+}
+.floor dl .h{
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.floor .mlr{
+    margin: 0 118px 0 118px;
+}
+
+
+
+
+
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>35-JavaScript-dowhile循环</title>
+    <script>
+        /*while (false) {
+            console.log(123);
+        }*/
+        let num = 1;
+        do {
+            console.log(123); // 123 123 123
+            num++; // 2 3 4
+        } while (num <= 3)
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.while循环格式：
+while (条件表达式) {
+    条件满足执行的语句
+}
+特点：只要条件表达式满足就会执行循环体；
+
+2.dowhile格式：
+do {
+    条件满足执行的语句；
+} while (条件表达式)
+特点：无论条件表达式是否为真，循环体都会被执行一次；
+-->

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>37-JavaScript-变量的作用域</title>
+    <script>
+       /* console.log(num);
+        var num = 123;
+        var num = 1234;*/
+       /*console.log(num);
+       let num = 123;
+       // let num = 234;*/
+
+       /*// 如果是通过var或者let定义的全局变量，那么可以从定义的那一行开始直到文件末尾都可以使用；
+       //  var num = 123;
+        let num = 123;
+       {
+           console.log(num);
+       }*/
+
+       // 如果是通过var定义的局部变量，那么可以从定义的那一行开始直到文件末尾都可以使用；
+       // 如果是通过let定义的局部变量，那么只能够在定义局部变量的那个{}里面才能够使用；
+       {
+           // var num = 123;
+           let num = 123;
+           console.log(num);
+       }
+       console.log(num);
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.在JavaScript中定义变量的两种方式
+ES6之前： var
+ES6开始： let
+2.两种方式的区别：
+如果是通过var定义变量，可以定义同名的变量，后定义会覆盖先定义的；可以先使用再定义（预解析）；
+如果是通过let定义变量，不可以定义同名的变量，否则会报错；不可以先使用再定义，会报错；
+3.什么是全局变量？
+全局变量就是定义在{}外面的变量；
+4.什么是局部变量？
+局部变量就是定义在{}里面的变量；
+-->
+<script>
+    {
+        console.log(num);
+    }
+</script>

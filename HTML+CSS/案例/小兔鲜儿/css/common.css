@@ -1,0 +1,9 @@
+/* 版心 */
+.wrapper{
+    width: 1240px;
+    margin: 0 auto;
+}
+/* 鼠标经过文字变绿色 */
+.shortcut .wrapper li a:hover{
+    color: aquamarine;
+}

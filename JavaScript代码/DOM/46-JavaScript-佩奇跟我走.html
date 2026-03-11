@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<img src="images/pig.gif" alt="">
+<script>
+    let oImg = document.querySelector('img');
+    document.body.onmousemove = function (e) {
+        // console.log(e.pageX, e.pageY);
+        console.log(getComputedStyle(oImg).width, getComputedStyle(oImg).height);
+        oImg.style.marginLeft = e.pageX - parseInt(getComputedStyle(oImg).width) / 2 + 'px';
+        oImg.style.marginTop = e.pageY - parseInt(getComputedStyle(oImg).height) / 2 + 'px';
+    }
+</script>
+</body>
+</html>

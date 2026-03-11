@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    body{
+        perspective: 500px;
+    }
+    img{
+        display: block;
+        width: 300px;
+        height: 500px;
+        margin: 70px auto;
+        /* 过渡 */
+        transition: all 1s;
+    }
+    /* 鼠标经过沿着自定义轴旋转45度 */
+    img:hover{
+        transform: rotate3d(1,1,0,45deg);
+    }
+</style>
+<body>
+    <img src="img/123.jpg" alt="">
+</body>
+</html>

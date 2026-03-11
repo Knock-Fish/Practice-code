@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <input type="text" v-model:value="name">	<!-- 此时输入框会有name值-->
+        <input type="text" v-model="name">
+        <!-- <h1 v-model:x="name"></h1>	此写法会报错！ -->
+    </div>
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        const vm = new Vue({
+            el:'#app',
+            data:{
+                name:'你好'
+            }
+        });
+    </script>
+</body>
+</html>

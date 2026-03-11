@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<style>
+    div{
+        margin-bottom: 10px;
+    }
+    .wh{
+        width: 200px;
+        height: 100px;
+        border: 1px solid grey;
+    }
+</style>
+<body>
+    <div id="app">
+        <!-- 绑定style样式--对象写法-->
+        <div class="wh" :style="styleObj">{{name}}</div>
+
+        <!-- 绑定style样式--数组写法-->
+        <div class="wh" :style="styleAry">{{name}}</div>
+
+    </div>
+    <script>
+        const vm = new Vue({
+            el:'#app',
+            data:{
+                name:'我是盒子',
+                styleObj:{
+                    fontSize:'40px',
+                    color:'red',
+                },
+                styleObj2:{
+                    backgroundColor:'blue'
+                },
+                styleAry:[
+                    {
+                        fontSize:'40px',
+                        color:'red',
+                    },
+                    {
+                    backgroundColor:'blue'
+                    }
+                ]
+            }
+        });
+    </script>
+</body>
+</html>

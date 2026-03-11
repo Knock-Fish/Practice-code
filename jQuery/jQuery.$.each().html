@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jQuery/jQuery.js"></script>
+</head>
+<body>
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <script>
+        let arr = ['red','green','blue']
+        $(function(){
+            // 遍历所有盒子
+            $.each($('div'),function(i,ele){
+                console.log('盒子索引号：',i);     // 索引号
+                console.log(ele);   // 元素对象
+            })
+            // 遍历数组
+            $.each(arr,function(i,ele){
+                console.log('数组索引号：',i);     // 索引号
+                console.log(ele);   // 元素对象
+            })
+            // 遍历对象
+            $.each({
+                uname:"张三",
+                age:18
+            },function(i,ele){
+                console.log(i);     // 对象的键
+                console.log(ele);   // 对象的值
+            })
+
+
+        })
+    </script>
+</body>
+</html>

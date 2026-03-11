@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>12-简易轮播图</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        div {
+            width: 670px;
+            height: 300px;
+            border: 1px solid #000;
+            margin: 100px auto;
+            position: relative;
+        }
+        div>p {
+            width: 100%;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+        }
+        span {
+            display: inline-block;
+            width: 30px;
+            height: 60px;
+            background-color: rgba(0,0,0,0.5);
+            font-size: 30px;
+            color: #fff;
+            text-align: center;
+            line-height: 60px;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <img src="images/ad1.jpg" alt="">
+    <p>
+        <span class="left"> < </span>
+        <span class="right"> > </span>
+    </p>
+</div>
+<script>
+    let imgArray = [
+        'images/ad1.jpg',
+        'images/ad2.jpg',
+        'images/ad3.jpg',
+        'images/ad4.jpg',
+        'images/ad5.jpg'
+    ];
+    let left = document.querySelector('.left');
+    let right = document.querySelector('.right');
+    let currentIndex = 0;
+    let bigImg = document.querySelector('div>img');
+    left.onclick = function () {
+        currentIndex--;
+        if (currentIndex < 0) {
+            currentIndex = imgArray.length - 1;
+        }
+        bigImg.src = imgArray[currentIndex];
+    };
+    right.onclick = function () {
+        currentIndex++;
+        if (currentIndex > imgArray.length - 1) {
+            currentIndex = 0;
+        }
+        bigImg.src = imgArray[currentIndex];
+    }
+</script>
+</body>
+</html>

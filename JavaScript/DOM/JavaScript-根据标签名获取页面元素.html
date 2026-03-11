@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<ul>
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+    <li>4</li>
+    <li>5</li>
+</ul>
+<ol>
+    <li>6</li>
+    <li>7</li>
+    <li>8</li>
+    <li>9</li>
+    <li>10</li>
+</ol>
+<script>
+    /*let lis = document.getElementsByTagName('li');  // 返回的是 获取过来元素对象的集合，以伪数组的形式存储的
+    // 如果页面中只有一个li，返回的还是伪数组的形式：[li]
+    // 如果页面中没有这个元素，返回的空的伪数组的形式：[]
+    console.log(lis);   // 获取lis元素对象集合(伪数组) [li, li, li, li, li]
+    console.log(lis[0]); //获取下标为 0 的元素
+
+    // 依次打印里面的元素对象可以采取遍历的方式
+    for (let i = 0; i < lis.length; i++ ){
+        console.log(lis[i]);
+    }*/
+
+
+    //获取某个元素(父元素)内部所有指定标签名的子元素
+    // element.getElementsByTagName('标签名');  父元素必须是指定的单个元素
+    let ols = document.getElementsByTagName('ol');  // 获取[ol]的内容
+
+    // 获取 ols 里面的 li 元素 [li, li, li, li, li]
+    console.log(ols[0].getElementsByTagName('li')); // 获取的父元素必须添加索引号
+
+
+
+</script>
+
+
+
+
+</body>
+</html>

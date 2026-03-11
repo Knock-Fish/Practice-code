@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <a href="index.html">后退</a>
+    <button>点击后退</button>
+    <script>
+        let btn = document.querySelector('button');
+        btn.addEventListener('click',function () {
+            // history.back();
+            history.go(-1);
+        })
+    </script>
+</body>
+</html>

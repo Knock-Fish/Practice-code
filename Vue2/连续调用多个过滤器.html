@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <!-- 多个过滤器串联调用 -->
+        <!-- 把 num 的值，交给 filterA 进行处理-->
+        <!-- 把 filterA 处理的结果，再交给 filterB 进行处理 -->
+        <!-- 最终把 filter 处理的结果，作为最终的值渲染到页面上 -->
+        <h2>{{num | filterA | filterB}}</h2>
+
+        <!-- 过滤器传参 -->
+        <h2>{{num | f(2,3)}}</h2>
+    </div>
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        new Vue({
+            el: '#app',
+            data: {
+                num: 10
+            },
+            filters: {
+                filterA() {
+                    return 999
+                },
+                // 过滤器处理函数的形参列表中
+                // 第一参数：永远都是“管道符”前面待处理的值
+                filterB(value) {
+                    return value * 10
+                },
+                // 从第二个参数开始，才是调用过滤器时传递过来的 n1 和 n2 参数
+                f(value,n1,n2){
+                    return value = value + n1 + n2
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

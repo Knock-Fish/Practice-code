@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>10-JavaScript转换为字符串</title>
+    <script>
+        let value = 123;
+        console.log(value); // 在谷歌浏览器种控制台如果是Number类型字体颜色是蓝色的
+        console.log(typeof value);
+        // 一下代码的含义：将value这个变量中存储的数据拷贝一份，然后将拷贝的数据转化为字符串类型返回给其他变量
+        // let res = value.toString();
+        // let res = String(value);
+        let res = value + "";
+        console.log(res);  // 在谷歌浏览器种控制台如果是String类型字体颜色是灰色的
+        console.log(typeof res);
+
+        // let value = true;
+        /*let value = false;
+        console.log(value); // 在谷歌浏览器种控制台如果是Number类型字体颜色是蓝色的
+        console.log(typeof value);
+        // 一下代码的含义：将value这个变量中存储的数据拷贝一份，然后将拷贝的数据转化为字符串类型返回给其他变量
+        // let res = value.toString();
+        let res = String(value);
+        console.log(res);  // 在谷歌浏览器种控制台如果是String类型字体颜色是灰色的
+        console.log(typeof res);*/
+
+        // 不能够通过toString将undefined数据类型转化为字符串类型
+        /*let value = undefined;
+        console.log(value); // 在谷歌浏览器种控制台如果是Number类型字体颜色是蓝色的
+        console.log(typeof value);
+        // 一下代码的含义：将value这个变量中存储的数据拷贝一份，然后将拷贝的数据转化为字符串类型返回给其他变量
+        // let res = value.toString();
+        let res = String(value);
+        console.log(res);  // 在谷歌浏览器种控制台如果是String类型字体颜色是灰色的
+        console.log(typeof res);*/
+
+        /*let value = null;
+        console.log(value); // 在谷歌浏览器种控制台如果是Number类型字体颜色是蓝色的
+        console.log(typeof value);
+        // 一下代码的含义：将value这个变量中存储的数据拷贝一份，然后将拷贝的数据转化为字符串类型返回给其他变量
+        // let res = value.toString();
+        let res = String(value);
+        console.log(res);  // 在谷歌浏览器种控制台如果是String类型字体颜色是灰色的
+        console.log(typeof res);*/
+
+        // 不能够直接使用常量调用toString方法
+        // let res = 123.toString();
+        // 因为这里是根据传入的数值生成一个新的数值，并不是直接修改原有的值；
+        /*let res = String(123);
+        console.log(res);
+        console.log(typeof res);*/
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.将Number数值类型转换为字符串类型
+2.将Boolean布尔类型转换为字符串类型
+3.将undefined未定义类型转换为字符串类型
+4.将Null空类型转换为字符串类型
+
+5.在JavaScript中如果需要将以上四种类型转化为字符串类型，常用的方法有3种：
+5.1对于Number和Boolean类型可以通过toString转化为字符串类型，不能够通过toString将undefined数据类型和Null空类型转化为字符串类型
+5.2 可以通过String(常量or变量)：转换为字符串
+5.3 还可以通过 变量or常量 + "" / ''
+-->

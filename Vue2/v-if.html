@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <div v-if="num === 1">一</div>          <!--当num = 1时显示-->
+        <div v-else-if="num === 2">二</div>     <!--当num = 2时显示-->
+        <div v-else-if="num === 3">三</div>     <!--当num = 3时显示-->
+        <div v-else>零</div>                    <!--当num不是以上值时显示-->
+        <button @click="num++">点击num++</button>
+    </div>
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        const vm = new Vue({
+            el:'#app',
+            data:{
+                num:0
+            }
+        });
+    </script>
+</body>
+</html>

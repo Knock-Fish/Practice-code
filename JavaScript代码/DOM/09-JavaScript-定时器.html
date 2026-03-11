@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>09-JavaScript-定时器</title>
+</head>
+<body>
+<button id="start">开始</button>
+<button id="close">结束</button>
+<script>
+    /*
+    在JavaScript中有两种定时器, 一种是重复执行的定时器, 一种是只执行一次的定时器
+    */
+    // 1.重复执行的定时器
+    let start = document.querySelector('#start');
+    let close = document.querySelector('#close');
+    let Id = null;
+    /*start.onclick = function () {
+        Id = setInterval(function () {
+            console.log('1');
+        }, 1000);
+    };
+    close.onclick = function () {
+        clearInterval(Id);
+    }*/
+    // 2.只执行一次的定时器
+    start.onclick = function () {
+        Id = setTimeout(function () {
+            console.log('2');
+        }, 3000);
+    };
+    close.onclick = function () {
+        clearTimeout(Id);
+    }
+</script>
+</body>
+</html>

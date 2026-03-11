@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>56-JavaScript-client属性</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            padding: 50px;
+            border: 50px solid #000;
+            background: red;
+            background-clip: content-box;
+        }
+    </style>
+</head>
+<body>
+<div id="box"></div>
+<script>
+    /*
+    1.offsetWidth = 宽度 + 内边距 + 边框
+     offsetHeight = 高度 + 内边距 + 边框
+    2.clientWidth = 宽度 + 内边距
+     clientHeight = 高度 + 内边距
+    */
+    let box = document.querySelector('#box');
+    console.log(box.clientWidth, box.clientHeight); // 200 200
+    console.log(box.offsetWidth, box.offsetHeight); // 300 300
+</script>
+</body>
+</html>

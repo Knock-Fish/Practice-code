@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>08-JavaScript-DOM事件</title>
+</head>
+<body>
+<button>我是按钮</button>
+<a href="http://www.baidu.com">我是a标签</a>
+<script>
+    /*
+    1.什么是事件?
+    用户和浏览器之间的交互行为我们就称之为事件,	比如：点击，移入/移出
+
+    2.如何给元素绑定事件?
+    在JavaScript中所有的HTML标签都可以添加事件
+    元素.事件名称 = function(){};
+    元素.addEventListener('事件名称', function() {})
+    当对应事件被触发时候就会自动执行function中的代码
+    */
+    let oButton = document.querySelector('button');
+    /*oButton.onclick = function () {
+        alert('11')
+    };*/
+    oButton.addEventListener('click', function () {
+        alert('22')
+    });
+    let oA = document.querySelector('a');
+    oA.onclick = function () {
+        alert('33');
+        // 以下的代码可以阻止元素的默认行为；
+        return false;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>03-JavaScript-获取DOM元素下</title>
+</head>
+<body>
+<div>
+    <h1>1</h1>
+    <h2>2</h2>
+    <p class="item">3</p>
+    <p>4</p>
+    <span>5</span>
+</div>
+<script>
+    // 1.获取指定元素所有的子元素
+    let oDiv = document.querySelector('div');
+    // let childrens = oDiv.children;
+    // let childrens = oDiv.childNodes;
+    // console.log(childrens);
+    /*
+    2.什么是节点?
+    DOM对象(document), 这个对象以树的形式保存了界面上所有的内容
+    HTML页面每一部分都是由节点(标签(元素),文本,属性)
+    */
+    // 3.获取指定节点中的第一个子节点
+    // let text = oDiv.firstChild;
+    // console.log(text);
+    //   获取指定元素中的第一个子元素
+    // let oH1 = oDiv.firstElementChild;
+    // console.log(oH1);
+    // 4.获取指定节点中最后一个子节点
+    // 4.获取指定元素中最后一个子元素
+    // let oSpan = oDiv.lastElementChild;
+    // console.log(oSpan);
+    // 5.通过子元素获取父元素/父节点
+    let oH1 = document.querySelector('h1');
+    // let parent = oH1.parentElement;
+    let parent = oH1.parentNode;
+    console.log(parent);
+    // 6.获取相邻上一个节点
+
+    //   获取相邻上一个元素
+    console.log(oH1.previousElementSibling);
+    // 7.获取相邻下一个节点
+
+    //   获取相邻下一个元素
+    let aaa = oH1.nextElementSibling;
+    console.log(aaa);
+</script>
+</body>
+</html>

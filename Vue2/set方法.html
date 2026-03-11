@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./vuejs/vue.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <!-- 添加对象属性 -->
+        <div v-for="(k,value) in student" :key="value">
+            <h3>{{k}}---{{value}}</h3>
+        </div>
+        <button @click="addGender">添加性别</button>
+        <button @click="rmAge">删除年龄</button>
+
+        <div v-for="(p,index) in student.hobby" :key="index">
+            <h3>{{index}}---{{p}}</h3>
+        </div>
+        <button @click="setHobby">修改爱好</button>
+        <button @click="addHobby">添加爱好</button>
+    </div>
+</body>
+<script>
+    new Vue({
+        el: '#app',
+        data: {
+            student: {
+                name: "张三",
+                age: 18,
+                hobby: [
+                    '游戏',
+                    '学习',
+                    '睡觉'
+                ]
+            }
+        },
+        methods: {
+            addGender() {
+                Vue.set(this.student, 'gender', '男')
+                // this.$set(this.student,'gender','男')
+            },
+            rmAge() {
+                Vue.delete(this.student, 'age')
+                // this.$delete(this.student,'age')
+
+            },
+            setHobby() {
+                Vue.set(this.student.hobby, 1, '吃饭')
+                // this.$set(this.student.hobby,1,'吃饭')
+            },
+            addHobby() {
+                this.student.hobby.push('敲代码')
+            }
+        },
+    });
+</script>
+
+
+</html>

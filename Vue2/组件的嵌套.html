@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="vuejs/vue.js"></script>
+</head>
+
+<body>
+    <div id="app">
+
+    </div>
+    <script>
+        const student = Vue.extend({
+            template: `
+        <div>
+            <h2>{{ name }}</h2>    
+        </div>
+    `,
+            data() {
+                return {
+                    name: '张三'
+                }
+            }
+
+        })
+        const school = Vue.extend({
+            template: `
+        <div>
+            <h2>{{ name }}</h2>
+            <student></student>
+        </div>
+    `,
+            data() {
+                return {
+                    name: '蓝翔'
+                }
+            },
+            components: {
+                student
+            }
+        })
+        const hello = Vue.extend({
+            template: `
+        <div>
+            <h2>{{ say }}</h2>    
+        </div>
+    `,
+            data() {
+                return {
+                    say: '你好呀'
+                }
+            }
+        })
+        const app = Vue.extend({
+            template: `
+        <div>
+            <school></school>
+            <hello></hello>
+        </div>
+    `,
+            components: {
+                school,
+                hello
+            }
+        })
+
+        const vm = new Vue({
+            template: `
+        <div>
+            <app></app>  
+        </div>
+    `,
+            el: '#app',
+            components: {
+                app
+            }
+        });
+    </script>
+</body>
+
+</html>

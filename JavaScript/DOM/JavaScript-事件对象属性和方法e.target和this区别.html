@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+    </ul>
+    <script>
+        let ul = document.querySelector('ul');
+        ul.onclick = function (e) {
+            // 给ul绑定了事件，this 就指向 ul
+            console.log(this);
+            // e.target 指向点击的对象，如点击的是 li，e.target 指向的就是 li
+            console.log(e.target);
+        }
+    </script>
+</body>
+</html>
+
+

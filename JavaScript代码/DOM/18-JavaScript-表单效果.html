@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>18-JavaScript-表单效果</title>
+</head>
+<body>
+<form action="http://www.baidu.com">
+    <input type="text" placeholder="请输入搜索关键字" name="text">
+    <input type="submit" value="搜索" disabled>
+</form>
+<script>
+    /*
+    需求: 输入框中没有内容就禁用提交按钮
+    */
+    let oText = document.querySelector('input[type=text]');
+    let oSubmit = document.querySelector('input[type=submit]');
+    oText.oninput = function () {
+        // console.log(this.value);
+        /*if (this.value.length === 0) {
+            oSubmit.disabled = true;
+        } else {
+            oSubmit.disabled = false;
+        }*/
+        oSubmit.disabled = this.value.length === 0;
+    }
+</script>
+</body>
+</html>

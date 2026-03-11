@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>11-JavaScript转化为数值类型</title>
+    <script>
+        // let str = '123';
+        // 如果字符串种没有数据，那么转换的结果为0；
+        // let str = '    ';
+        // 如果字符串里面的数据包含字母，那么转化的结果是NaN  Not a Number
+        let str = '12.123px';
+        // parseInt和parseFloat都会从左往右来提取数值，一旦遇到非数值那么就会立即停止，
+        //  如果停止的时候还没有提取到数值，那么久返回NaN
+        // let str = 'a12px';
+        console.log(str);
+        console.log(typeof str);
+        // let res = Number(str);
+        // let res = Number('123');
+        // let res = +str;
+        // let res = -str;
+        // let res = parseInt(str);
+        let res = parseFloat(str);
+        console.log(res);
+        console.log(typeof res);
+
+        // 如果布尔类型是true，那么转化为数值之后的结果是1， 如果是false那么转换的结果是0
+        // let str = true;
+        /*let str = false;
+        console.log(str);
+        console.log(typeof str);
+        let res = Number(str);
+        // let res = Number('123');
+        console.log(res);
+        console.log(typeof res);*/
+
+/*        // let str = undefined;
+        // 可以将null转化为0
+        let str = null;
+        console.log(str);
+        console.log(typeof str);
+        let res = Number(str);
+        // let res = Number('123');
+        console.log(res);
+        console.log(typeof res);*/
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+在JavaScript中如果需要将其他数据转类型转化为数值类型，常用的方法有3种：
+1.可以通过Number(常量or变量): 转化为数值
+2.还可以通过 + - 来进行转换, + / - 本质上就是调用Number这个函数；
+3.还可以通过parseInt/parseFloat来进行转化
+-->

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>57-JavaScript-scroll属性</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            padding: 50px;
+            border: 50px solid #000;
+            background: red;
+            background-clip: content-box;
+            color: deepskyblue;
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+<div id="box">
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+    我是内容<br/>
+</div>
+<script>
+    // scrollWidth/scrollHeight
+    let oBox = document.querySelector('#box');
+    // 1.内容没有超出元素的范围时
+    // scrollWidth = width + padding = clientWidth
+    // scrollHeight = height + padding = clientHeight
+    // console.log(oBox.scrollWidth, oBox.scrollHeight); // 200 200
+
+    // 2.内容超出元素的范围时
+    // scrollWidth/scrollHeight = 元素的宽高 + 内边距 + 超出的宽高；
+
+    // 3.scrollLeft/scrollTop
+    // scrollLeft/scrollTop主要是获取内容超出内边距的范围
+    oBox.onscroll = function () {
+        console.log(oBox.scrollTop, oBox.scrollLeft);
+    }
+</script>
+</body>
+</html>

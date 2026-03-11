@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .father{
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            margin: 50px 80px;
+        }
+        .son{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            margin-left: 30px;
+        }
+    </style>
+</head>
+<body>
+<div class="father">
+    <div class="son"></div>
+</div>
+    <script>
+        // offsetLeft  offsetTop
+        let father = document.querySelector('.father');
+        let son = document.querySelector('.son');
+        // 可以得到元素的偏移 位置 返回的值不带单位
+        console.log('父级的左偏移量：' + father.offsetLeft);
+        console.log('父级的上偏移量：' + father.offsetTop);
+        // 子级以带有定位的父级为准 如果有父级或者父级没有定位 则以body为准
+        console.log('子级的左偏移量' + son.offsetLeft);
+
+    </script>
+</body>
+</html>

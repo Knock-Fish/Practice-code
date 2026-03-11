@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>73-JavaScript-ES6类和对象</title>
+    <script>
+        /*
+        1.在ES6之前如果要定义一个类，我们可以通过构造函数来定义；
+        * */
+        /*function Person(myName, myAge) {
+            // 实例属性
+            this.name = myName;
+            this.age = myAge;
+            // 实例方法
+            this.say = function () {
+                console.log('hello world');
+            };
+            // 静态属性
+            Person.num = 333;
+            // 静态方法
+            Person.test = function () {
+                console.log('test');
+            }
+        }
+        let person = new Person('zs',33);
+        console.log(person.name, person.age);
+        person.say();
+        console.log(Person.num);
+        Person.test();*/
+
+        /*
+        2.从ES6开始之后系统提供了一个class属性，这个属性是专门用来定义类的；
+        * */
+        class Person {
+            // 实例属性
+            // 以下定义“实例属性”不是ES6正式版推荐的写法
+            // 在ES6中添加实例属性都是要在constructor构造函数中添加；
+            /*name = 'zs';
+            age = 33;*/
+            constructor (myName, myAge) {
+                this.name = myName;
+                this.age = myAge;
+            }
+            // 实例方法
+            say () {
+                console.log('hello world');
+            }
+            // 静态属性
+            // 在ES6类中不推荐使用static来定义静态属性
+            static num = 333;
+            // 静态方法
+            static test() {
+                console.log('test');
+            }
+        }
+        let person = new Person('ls', 44);
+        console.log(person.name, person.age);
+        person.say();
+        console.log(Person.num);
+        Person.test();
+    </script>
+</head>
+<body>
+
+</body>
+</html>

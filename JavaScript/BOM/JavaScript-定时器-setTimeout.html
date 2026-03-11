@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <script>
+        // 语法规范
+        // 延时时间单位是毫秒，如果省略默认是0
+        setTimeout(function () {
+            console.log('4秒到');
+        },4000);    // 4秒后触发
+
+        // 调用函数可以直接写函数
+        function callback() {
+            console.log('到时');
+        }
+        setTimeout(callback,1000);  // 1秒后输出
+        // 还可以'函数名()'
+        //setTimeout('callback()',2000); // 不提倡
+
+        // 页面如有多个定时器，可以给定时器加标识符（名字）
+        let time1 = setTimeout(callback,2000);  // 2秒后输出
+        let time2 = setTimeout(callback,3000);  // 3秒后输出
+
+    </script>
+</body>
+</html>

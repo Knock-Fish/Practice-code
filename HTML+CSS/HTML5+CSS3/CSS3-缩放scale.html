@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    div{
+        width: 100px;
+        height: 100px;
+        margin: 70px auto;
+    }
+    div:first-child{
+        background-color: blue;
+        /*放大2倍*/
+        /*transform: scale(2,2);*/
+        transform: scale(2);
+    }
+    div:nth-child(2){
+        background-color: red;
+        /*缩小0.5倍*/
+        transform: scale(0.5,0.5);
+    }
+    div:last-child{
+        background-color: yellow;
+    }
+</style>
+<body>
+    <div>放大2倍</div>
+    <div>缩小0.5倍</div>
+    <div>100px</div>
+</body>
+</html>
+
+

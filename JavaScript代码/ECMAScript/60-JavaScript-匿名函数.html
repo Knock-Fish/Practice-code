@@ -1,0 +1,59 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>60-JavaScript-匿名函数</title>
+    <script>
+        /*
+        1.什么是匿名函数？
+        匿名函数就是没有函数名称的函数；
+        2.匿名函数注意点：匿名函数不能够只定义不使用；
+        3.匿名函数作用
+        3.1 作为其他函数的参数
+        3.2 作为其他函数的返回值
+        3.3 作为一个立即执行函数,必须通过()将匿名函数包裹起来，然后在后面加上()来立即执行匿名函数；
+        * */
+        /*function () {
+            console.log('hello world');
+        }*/
+
+        /*function test(fn) {
+            fn();
+        }
+        test(function () {
+            console.log('hello world');
+        })*/
+
+        // 回调函数就是一个函数A作为参数传递给一个函数B，并且在函数B中调用了函数A
+        /*function test(callback) {
+            let name = 'zs', age = 33, gender = 'male';
+            callback(name, age, gender)
+        }
+        test(function (name, age, gender) {
+            console.log(name, age, gender);
+        })*/
+
+        /*function test() {
+            return function () {
+                console.log('hello world');
+            };
+        }
+        test()();*/
+
+        /*(function () {
+            console.log('hello world');
+        })()*/
+
+        function cal(num1, num2, fn) {
+            return fn(num1, num2)
+        }
+        let res = cal(45, 55, function (a, b) {
+            return a + b;
+        });
+        console.log(res);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

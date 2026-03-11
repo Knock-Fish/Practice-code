@@ -1,0 +1,31 @@
+2025-08-13 13:52:50.279 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-08-13 13:52:50.289 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:52:50.289 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:52:50.289 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:52:50.289 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:28.625 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-08-13 13:53:28.636 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:28.636 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:28.636 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:28.636 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:28.704 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-08-13 13:53:29.091 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 1485624601.
+2025-08-13 13:53:29.094 [main] DEBUG com.mybatis.mapper.BookMapper.insertBatchByForeach - ==>  Preparing: insert into book values (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?)
+2025-08-13 13:53:49.535 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-08-13 13:53:49.547 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:49.547 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:49.547 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:49.547 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:53:49.623 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-08-13 13:53:49.917 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 1485624601.
+2025-08-13 13:53:49.920 [main] DEBUG com.mybatis.mapper.BookMapper.insertBatchByForeach - ==>  Preparing: insert into book values (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?)
+2025-08-13 13:54:49.234 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-08-13 13:54:49.245 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:54:49.245 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:54:49.245 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:54:49.245 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - PooledDataSource forcefully closed/removed all connections.
+2025-08-13 13:54:49.312 [main] DEBUG org.apache.ibatis.transaction.jdbc.JdbcTransaction - Opening JDBC Connection
+2025-08-13 13:54:49.596 [main] DEBUG o.apache.ibatis.datasource.pooled.PooledDataSource - Created connection 1485624601.
+2025-08-13 13:54:49.599 [main] DEBUG com.mybatis.mapper.BookMapper.insertBatchByForeach - ==>  Preparing: insert into book values (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?) , (null, ?, ?, ?, ?, ?)
+2025-08-13 13:54:49.624 [main] DEBUG com.mybatis.mapper.BookMapper.insertBatchByForeach - ==> Parameters: 9001(String), C(String), 李四(String), 99.9(Double), 2024-10-9(String), 9001(String), C(String), 李四(String), 99.9(Double), 2024-10-9(String), 9001(String), C(String), 李四(String), 99.9(Double), 2024-10-9(String)
+2025-08-13 13:54:49.634 [main] DEBUG com.mybatis.mapper.BookMapper.insertBatchByForeach - <==    Updates: 3

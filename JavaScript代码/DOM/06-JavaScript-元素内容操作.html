@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>06-JavaScript-元素内容操作</title>
+</head>
+<body>
+<div>
+    我是div
+    <h1>我是标题</h1>
+    <p>我是段落</p>
+</div>
+<script>
+    let oDiv = document.querySelector('div');
+   // 1.获取元素内容 innerHTNL/innerText/textContent
+    // innerHTML获取到的内容是包含标签的，但是innerText/textContent获取的内容是不包含标签的；
+    // innerText获取的内容会去除两端的空格，但是innerHTML/textContent获取的内容不会去除两端的空格；
+    console.log(oDiv.innerHTML);
+    console.log(oDiv.innerText);
+    console.log(oDiv.textContent);
+
+    // 2.设置元素内容
+    // 无论是通过innerHTNL/innerText/textContent设置的内容，都会覆盖原有的内容；
+    // 通过innerHTML设置的内容，如果包含了标签，那么首先会先转换为标签然后再设置；
+    // 通过innerText/textContent设置的内容，如果包含标签，是直接将内容当做字符串添加；
+    // oDiv.innerHTML = 123;
+    // oDiv.innerText = 234;
+    // oDiv.textContent = 456;
+    // oDiv.innerHTML = "<h1>呵呵</h1>";
+    // oDiv.innerText = "<h1>呵呵</h1>";
+    oDiv.textContent = "<h1>呵呵</h1>";
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<ol>
+    <li>A</li>
+    <li>B</li>
+    <li>C</li>
+</ol>
+<ul>
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+</ul>
+<script>
+    let ol = document.querySelector('ol');
+    let ul = document.querySelector('ul');
+    // node.cloneNode() 括号为空或者里面是false 浅拷贝 只复制标签不复制里面的内容
+    let olli = ol.children[0].cloneNode();
+    let ulli = ul.children[0].cloneNode(true);
+    console.log(ol.appendChild(olli));   
+    console.log(ul.appendChild(ulli));
+</script>
+</body>
+</html>

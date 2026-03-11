@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>61-JavaScript-箭头函数</title>
+    <script>
+        /*function say() {
+            console.log('hello world');
+        }
+        say();*/
+
+        /*let say = function () {
+            console.log('hello world');
+        };
+        say();*/
+
+        // =>
+        // 可以将function替换为箭头 =>
+        /*let say = (name) => {
+            console.log(name);
+        };
+        say('zs');*/
+
+        // 如果形参列表中传入的只有一个参数，那么()是可以省略的；
+        /*let say = name => {
+            console.log(name);
+        };
+        say('zs');*/
+
+        // 如果函数体中只有一句代码需要执行，那么{}也是可以省略的；
+        /*let say = name => console.log(name);
+        say('zs');*/
+
+        function say(name) {
+            return name;
+        }
+        let test = name => say(name);
+        console.log(test('zs'));
+    </script>
+</head>
+<body>
+
+</body>
+</html>

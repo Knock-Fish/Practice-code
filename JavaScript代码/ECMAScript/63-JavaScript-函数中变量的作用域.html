@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>63-JavaScript-函数中变量的作用域</title>
+    <script>
+       /* var num = 222; // 全局变量
+        let num1 = 333; // 全局变量
+        {
+            var value = 2222; // 全局变量
+            let value1 = 4444; // 局部变量
+        }
+        console.log(value);*/
+
+       // 在函数体里面不管是通过var还是let定义的变量都是局部变量，只能够在当前的函数体中使用；
+        let num = 222;
+        function say() {
+            var value = 333;
+            value1 = 444;
+            console.log(num);
+        }
+
+        // say();
+        // console.log(value);
+       say();
+       console.log(value1);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

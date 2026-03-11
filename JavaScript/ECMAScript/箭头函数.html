@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const fn = a => a;
+        // console.log(fn(1));
+
+        // function fn() { 
+        //     console.log(this);      // {name: 'zhangsan'}
+        //     return () => {
+        //         console.log(this);  // {name: 'zhangsan'}
+        //     }
+        // }
+        // const obj = {name: 'zhangsan'};
+        // const resFn = fn.call(obj);
+        // resFn();
+
+
+        // function fn() {
+        //     console.log(this);
+        //     function fun() {
+        //         console.log(this);
+        //         const jt = () => {
+        //             console.log(this);
+        //         }
+        //         function fm() {
+        //             console.log(this)
+        //         }
+        //         jt();
+        //         fm();
+        //     }
+        //     const f = fun.call(obj);
+        // }
+        // const obj = { name: 'zhangsan' };
+        // fn();
+
+
+        // const fn = () => {
+        //     console.log(this);
+        // }
+        // //fn();
+
+
+
+        // const fn = (name) => ({name});
+        // console.log(fn('张三'));
+
+
+        const obj = {
+            uname: 'zhangsan',
+            sayHi: function() {
+                console.log(this);		// this 指向 window
+            }
+        }
+        obj.sayHi.call(obj);
+
+
+    </script>
+</body>
+
+</html>

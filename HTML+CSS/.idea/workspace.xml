@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="b1597e69-cbe2-4f92-8bf1-673efa61a274" name="Default Changelist" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="2IiDnaV8qfwNRchmbAYzE6DHbZi" />
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b1597e69-cbe2-4f92-8bf1-673efa61a274" name="Default Changelist" comment="" />
+      <created>1670655677879</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1670655677879</updated>
+      <workItem from="1670655679044" duration="4509000" />
+      <workItem from="1670670003092" duration="594000" />
+      <workItem from="1670682718471" duration="14000" />
+      <workItem from="1671114534275" duration="336000" />
+      <workItem from="1671116528790" duration="1842000" />
+      <workItem from="1671149787307" duration="13000" />
+      <workItem from="1671165423810" duration="17587000" />
+      <workItem from="1671200808442" duration="176000" />
+      <workItem from="1671205120540" duration="259000" />
+      <workItem from="1671255502312" duration="41000" />
+      <workItem from="1671256001474" duration="4000" />
+      <workItem from="1671256032584" duration="63000" />
+      <workItem from="1671620410422" duration="825000" />
+      <workItem from="1671622102819" duration="24000" />
+      <workItem from="1671807194156" duration="2037000" />
+      <workItem from="1671843039350" duration="507000" />
+      <workItem from="1671861525893" duration="4882000" />
+      <workItem from="1676097279861" duration="2777000" />
+      <workItem from="1676133094836" duration="58000" />
+      <workItem from="1676184804863" duration="10000" />
+      <workItem from="1676200330003" duration="845000" />
+      <workItem from="1676216239361" duration="2805000" />
+      <workItem from="1676262394706" duration="230000" />
+      <workItem from="1676262778813" duration="5806000" />
+      <workItem from="1676305022823" duration="340000" />
+      <workItem from="1676612567338" duration="792000" />
+      <workItem from="1676620938596" duration="6000" />
+      <workItem from="1676725412441" duration="1702000" />
+      <workItem from="1676737980688" duration="494000" />
+      <workItem from="1676767659550" duration="2466000" />
+      <workItem from="1676787952219" duration="2379000" />
+      <workItem from="1676798058267" duration="4648000" />
+      <workItem from="1676861900792" duration="626000" />
+      <workItem from="1677044081928" duration="11000" />
+      <workItem from="1677044104906" duration="2000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+</project>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>27-JavaScript-全选反选</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .music {
+            width: 400px;
+            height: 330px;
+            border: 1px solid #000;
+            margin: 100px auto;
+            box-shadow: 0 0 10px #000;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        .music>h3 {
+            text-align: center;
+            font-size: 20px;
+            line-height: 36px;
+            border-bottom: 1px solid #ccc;
+        }
+        li {
+            list-style: none;
+            height: 30px;
+            line-height: 30px;
+            border-bottom: 1px solid #ccc;
+        }
+        .music>div {
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="music">
+    <h3>歌曲排行榜</h3>
+    <ul>
+        <li><input type="checkbox">醒着做梦</li>
+        <li><input type="checkbox">男人不应该让女人流泪</li>
+        <li><input type="checkbox">女人不应该让男人太累</li>
+        <li><input type="checkbox">狂浪</li>
+        <li><input type="checkbox">生僻字</li>
+        <li><input type="checkbox">沙漠骆驼</li>
+        <li><input type="checkbox">最美的期待</li>
+        <li><input type="checkbox">光年之外</li>
+    </ul>
+    <div>
+        <button id="all_select">全选</button>
+        <button id="cancel_select">取消全选</button>
+        <button id="reverse_select">反选</button>
+    </div>
+</div>
+<script>
+    let checkBoxs = document.querySelectorAll('input[type=checkbox]');
+    let allSelect = document.querySelector('#all_select');
+    let cancel_select = document.querySelector('#cancel_select');
+    let reverse_select = document.querySelector('#reverse_select');
+    allSelect.onclick = function () {
+        checkBoxs.forEach(function (item) {
+            item.checked = true;
+        })
+    };
+    cancel_select.onclick = function () {
+        checkBoxs.forEach(function (item) {
+            item.checked = false;
+        })
+    };
+    reverse_select.onclick = function () {
+        checkBoxs.forEach(function (item) {
+            item.checked = !item.checked;
+        })
+    }
+</script>
+</body>
+</html>

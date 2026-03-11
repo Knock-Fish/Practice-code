@@ -1,0 +1,25 @@
+/* 头部导航 */
+.shortcut{
+    height: 52px;
+    background-color: #333;
+}
+.wrapper{
+    height: 52px;
+}
+.shortcut .wrapper ul{
+    float: right;
+}
+.shortcut .wrapper li{
+    float: left;
+    line-height: 52px;
+}
+/* 精灵图手机 */
+.shortcut .wrapper li a{
+    background: url(../images/sprites.png); 
+}
+/* 导航文字边框 */
+.shortcut .wrapper li a{
+    padding: 0 15px;
+    border-left: 1px solid #666666;
+    color: #fff;
+}

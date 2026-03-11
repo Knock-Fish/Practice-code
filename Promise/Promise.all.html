@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let p1 = new Promise((resolve, reject) => {
+            resolve('OK');
+        })
+        let p2 = Promise.resolve('Yes');
+        let p3 = Promise.resolve(10);
+
+        let p4 = Promise.reject('Error');
+        // 将成功的Promise对象放入result数组
+        const result = Promise.all([p1, p2, p3]);
+        console.log(result);
+
+        // 如果有一个失败了就直接失败
+        const errorResult = Promise.all([p1, p2, p3, p4]);
+        console.log(errorResult);
+    </script>
+</body>
+</html>

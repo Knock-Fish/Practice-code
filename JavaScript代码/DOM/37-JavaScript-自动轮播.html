@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>轮播图</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .banner {
+            width: 564px;
+            height: 315px;
+            border: 1px solid #000;
+            margin: 100px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        ul {
+            list-style: none;
+            display: flex;
+        }
+        ul>li>img {
+            width: 564px;
+            height: 315px;
+        }
+        p {
+            width: 100%;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+        }
+        p>span {
+            display: block;
+            width: 40px;
+            height: 40px;
+            color: #fff;
+            text-align: center;
+            line-height: 40px;
+            background-color: rgba(0,0,0,0.3);
+            font-size: 20px;
+            user-select: none;
+            cursor: pointer;
+        }
+        p>span:nth-of-type(1) {
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+        p>span:nth-of-type(2) {
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+        }
+        ol {
+            list-style: none;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: 20px;
+            display: flex;
+            background-color: rgba(255,255,255,0.3);
+            border-radius: 6px;
+        }
+        ol>li {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #fff;
+            margin: 2px;
+        }
+        .active {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+<div class="banner">
+    <ul>
+        <li><img src="bannerImage/1.jpg" alt=""></li>
+        <li><img src="bannerImage/2.png" alt=""></li>
+        <li><img src="bannerImage/3.png" alt=""></li>
+        <li><img src="bannerImage/4.jpg" alt=""></li>
+        <li><img src="bannerImage/5.png" alt=""></li>
+        <li><img src="bannerImage/1.jpg" alt=""></li>
+    </ul>
+    <p>
+        <span class="left"> < </span>
+        <span class="right"> > </span>
+    </p>
+    <ol>
+        <li class="active"></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ol>
+</div>
+<script>
+    // 1.获取需要操作的元素
+    let oUl = document.querySelector('ul');
+    let oLeft = document.querySelector('.left');
+    let oRight = document.querySelector('.right');
+    let olLis = document.querySelectorAll('ol>li');
+    let banner = document.querySelector('.banner');
+    let timeId = null;
+    // 获取一张图片宽度
+    let imgWidth = 564;
+    // 定义一个变量记录滚动到第几张图片
+    let currentIndex = 0;
+    // 定义一个变量记录上一次点击小圆圈的索引号
+    let circleIndex = 0;
+    // 2.监听向右按钮的点击事件
+    oRight.onclick = function () {
+        olLis[circleIndex].className = '';
+        currentIndex++;
+        circleIndex++;
+        if (currentIndex > oUl.children.length - 1) {
+            currentIndex = 0;
+            // 快速切换到第一张
+            oUl.style.marginLeft = -currentIndex * imgWidth + 'px';
+            currentIndex++;
+        }
+        if (circleIndex > olLis.length - 1) {
+            circleIndex = 0;
+        }
+        olLis[circleIndex].className = 'active';
+        easeAnimation(oUl, -currentIndex * imgWidth);
+    };
+    // 3.监听向左按钮的点击事件
+    oLeft.onclick = function () {
+        olLis[circleIndex].className = '';
+        circleIndex--;
+        currentIndex--;
+        if (currentIndex < 0) {
+            currentIndex =  oUl.children.length - 1;
+            // 快速切换到最后一张图片
+            oUl.style.marginLeft = -currentIndex * imgWidth + 'px';
+            currentIndex--;
+        }
+        if (circleIndex < 0) {
+            circleIndex = olLis.length - 1;
+        }
+        olLis[circleIndex].className = 'active';
+        easeAnimation(oUl, -currentIndex * imgWidth);
+    };
+    // 4.监听小圆圈的点击事件
+    for (let i = 0; i < olLis.length; i++) {
+        olLis[i].onclick = function () {
+            // 清除上一个小圆圈的样式
+            olLis[circleIndex].className = '';
+            // 设置当前点击小圆圈的样式
+            this.className= 'active';
+            easeAnimation(oUl, -i * imgWidth);
+            // 保存当前这一次的索引号
+            circleIndex = i;
+            currentIndex = circleIndex;
+        }
+    }
+    // 5.自动轮播
+    let timeId2 = setInterval(function () {
+        oRight.onclick();
+    }, 2000);
+    // 6.鼠标移入暂停自动轮播
+    banner.onmouseenter = function () {
+        clearInterval(timeId2)
+    };
+    // 7.鼠标移出的时候重新开始自动轮播
+    banner.onmouseleave = function () {
+        timeId2 = setInterval(function () {
+            oRight.onclick();
+        }, 2000)
+    };
+    function easeAnimation(ele, target) {
+        clearInterval(timeId);
+        timeId = setInterval(function () {
+            // 1.获取当前元素的初始位置
+            let begin = parseInt(ele.style.marginLeft) || 0;
+            // console.log(begin);
+            // console.log(target - begin);
+            // 2.设置移动的步长
+            // 缓动动画步长的公式
+            // step = （结束位置 - 初始位置）* 缓动系数（0-1）
+            let step = (target - begin) * 0.4;
+            begin += step;
+            // console.log(step, 1);
+            // if (begin > target) {
+            if (Math.abs(Math.floor(step)) <= 1) {
+                clearInterval(timeId);
+                begin = target;
+            }
+            // 3.重新设置元素的位置
+            ele.style.marginLeft = begin + 'px';
+        }, 50)
+    }
+</script>
+</body>
+</html>

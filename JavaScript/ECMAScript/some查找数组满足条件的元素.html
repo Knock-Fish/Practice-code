@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [30, 3, 44, 67, 23];
+        let flag = arr.some(function(value){
+            return value >= 20;
+        })
+        console.log(flag);      // true
+
+
+        let arr1 = ['red', 'blue', 'pink'];
+        let flag1 = arr1.some(function(value){
+            return value == 'green';
+        })
+        console.log(flag1);     // false
+    </script>
+</body>
+</html>

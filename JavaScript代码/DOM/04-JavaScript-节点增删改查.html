@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>04-JavaScript-元素增删改查</title>
+</head>
+<body>
+<div>
+    <h1>我是标题</h1>
+    <p>我是段落</p>
+</div>
+<script>
+    // 1.创建节点 createElement
+    let oA = document.createElement('a');
+    console.log(oA);
+    // 2.添加节点 appendChild:插入到指定节点的最后面
+    let oDiv = document.querySelector('div');
+    // oDiv.appendChild(oA);
+    // 3.插入节点 insertBefore：必须借助父元素插入节点
+    // 第一个参数：插入的新节点
+    // 第二个参数：插入到哪个节点前面
+    let oP = document.querySelector('p');
+    // oDiv.insertBefore(oA, oDiv.firstElementChild);
+    // oDiv.insertBefore(oA, oDiv.children[0]);
+    oDiv.insertBefore(oA, oP);
+    // 4.删除节点 removeChild:必须借助父元素删除子元素
+    // oDiv.removeChild(oP);
+    // 5.克隆节点 cloneNode
+    // 默认情况下cloneNode方法不会克隆子元素，如果想克隆子元素那么需要往cloneNode方法中传入true
+    // let newDiv = oDiv.cloneNode();
+    let newDiv = oDiv.cloneNode(true);
+    console.log(newDiv);
+</script>
+</body>
+</html>

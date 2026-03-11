@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>41-JavaScript-事件执行的三个阶段</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+			}
+			.father {
+				width: 300px;
+				height: 300px;
+				background: red;
+			}
+			.son {
+				width: 150px;
+				height: 150px;
+				background: blue;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="father">
+			<div class="son"></div>
+		</div>
+		<script>
+			let father = document.querySelector('.father');
+			let son = document.querySelector('.son');
+			/*father.addEventListener('click', function () {
+				console.log('father');
+			}, false);
+			son.addEventListener('click', function () {
+				console.log('son');
+			}, false);*/
+			father.onclick = function () {
+				console.log('father');
+			};
+			son.onclick = function () {
+				console.log('son');
+			}
+			/*
+    1.事件的三个阶段
+    1.1.捕获阶段(从外向内的传递事件)
+    1.2.当前目标阶段
+    1.3.冒泡的阶段(从内向外的传递事件)
+    2.注意点:
+    三个阶段只有两个会被同时执行
+    要么捕获和当前, 要么当前和冒泡
+    */
+			/*
+    1.如何设置事件到底是捕获还是冒泡?
+    通过addEventListener方法, 这个方法接收三个参数
+    第一个参数: 事件的名称
+    第二个参数: 回调函数
+    第三个参数: false冒泡  / true 捕获
+    注意点:
+    onXxx的属性, 不接收任何参数, 所以默认就是冒泡
+    */
+
+		</script>
+	</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>53-JavaScript-获取元素宽高其它方式</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            padding: 50px;
+            border: 50px solid #000;
+            background: red;
+            background-clip: content-box;
+        }
+    </style>
+</head>
+<body>
+<div id="box"></div>
+<script>
+    // 1.通过getComputedStyle获取宽高
+    // 1.1 获取到的宽高不包括内边距和边框的；
+    // 1.2 只能够获取不能够设置；
+    // 1.3 不仅可以获取行内样式设置的宽高也能够获取css设置的宽高
+    /*let oBox = document.querySelector('#box');
+    oBox.style.width = '200px';
+    oBox.style.height = '200px';
+    console.log(getComputedStyle(oBox).width, getComputedStyle(oBox).height);*/
+
+    // 2.通过style属性获取宽高
+    // 2.1 只能够获取行内样式设置的宽高；
+    // 2.2 只能够获取也能够设置；
+    // 2.3 获取到的宽高不包括内边距和边框的；
+    /*let oBox = document.querySelector('#box');
+    console.log(oBox.style.width, oBox.style.height);*/
+
+    // 3.offsetWidth/offsetHeight
+    // 3.1 可以获取到行内样式设置的宽高，也能够获取css设置的宽高
+    // 3.2 只能够获取不能够设置；
+    // 3.3 获取到的宽高 = width/height + 内边距 + border；
+    let oBox = document.querySelector('#box');
+    console.log(oBox.offsetWidth, oBox.offsetHeight);
+    // oBox.offsetWidth = '500px';
+</script>
+</body>
+</html>

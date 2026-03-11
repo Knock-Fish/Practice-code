@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <!-- 把 name 对应的值，渲染到 p标签中 -->
+        <h2 v-text="name"></h2>
+        <!-- p标签中如已有默认的内容而且有加v-text，则会覆盖原内容-->
+        <h2 v-text="age">99</h2>
+    </div>
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        new Vue({
+            el:'#app',
+            data:{
+                name:'张三',
+                age:18
+            }
+        });
+    </script>
+</body>
+</html>

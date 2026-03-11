@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <script>
+        // 转换为字符串
+        let num = 10;
+        // toString()   变量名.toString()
+        let str1 = num.toString();
+        console.log(str1);
+
+        //String()  String(变量名)
+        console.log(String(num));
+
+        // 加号拼接字符串（隐式转换） 变量名 + '字符串'
+        console.log(num + '');
+
+        // 转换为数字型
+        //parseInt(变量) 可以把 字符串的转换为数字型 得到是整数
+        console.log(parseInt('3.14'));  // 3 取整
+        console.log(parseInt('3.94'));  // 3 取整
+        console.log(parseInt('120px')); //120 会去掉这个px单位
+        console.log(parseInt('r123px'));    //NaN
+
+        //parseFloat(变量) 可以把 字符型的转换为数字型 得到的是小数 浮动数
+        console.log(parseFloat('3.14'));    // 3.14
+        console.log(parseFloat('120px'));   // 120 会去掉这个px单位
+        console.log(parseFloat('r123px'));  //NaN
+
+        // Number(变量) 将string类型转换为数值型
+        let str2 = '123';
+        console.log(Number(str2));  // 123
+        console.log(Number('12'));  // 12
+
+        // 算术运算 - + * /  隐式转换
+        console.log('12' - 0); // 12
+        console.log('123' - '120'); // 3
+        console.log('123' * 1); //123
+
+
+        //转换为布尔类型 Boolean()
+        // 代表空、否定的值会被转换为false
+        console.log(Boolean(''));    // false
+        console.log(Boolean('0'));    // false
+        console.log(Boolean('NaN'));    // false
+        console.log(Boolean('null'));    // false
+        console.log(Boolean('undefined'));    // false
+        console.log(Boolean('布尔类型'));    // true
+        console.log(Boolean(12));    // true
+
+
+
+
+    </script>
+
+</body>
+</html>

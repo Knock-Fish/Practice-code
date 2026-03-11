@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let obj = {
+            id: 1,
+            pname: '小米',
+            price: 1999
+        };
+
+        // Object.defineProperty() 定义新属性或修改原有的属性
+
+        // 1、添加属性
+        Object.defineProperty(obj, 'num', {		// 如果没有该属性则添加，有则修改
+            value: 1000
+            // 通过Object.defineProperty()新添加的属性，enumerable默认为false，若想被遍历则可以修改为 true
+        });
+        console.log(obj);		// {id: 1, pname: '小米', price: 1999, num: 1000}
+
+
+        // 2、修改属性
+        Object.defineProperty(obj, 'price', {		// 如果没有该属性则添加，有则修改
+            value: 10
+        });
+        console.log(obj);		// {id: 1, pname: '小米', price: 10, num: 1000}
+
+
+        // 3、writable
+        Object.defineProperty(obj, 'id', {
+            // false为不允许修改值，默认也为false，true则允许修改值
+            writable: false
+        })
+        obj.id = 2;
+        console.log(obj);       // {id: 1, pname: '小米', price: 10, num: 1000}
+
+
+        // 4、enumerable
+        Object.defineProperty(obj, 'color', {
+            value: 'blue',
+            // enumerable默认为false
+            enumerable: false
+        })
+        console.log(Object.keys(obj));      // enumerable 为 false 时输出：['id', 'pname', 'price']
+									        // enumerable 为 true 时输出：['id', 'pname', 'price', 'color']
+
+        // 5、configurable
+        Object.defineProperty(obj, 'pname', {
+            configurable: false,    // configurable 如果为false，则不允许删除这个属性，不允许在修改参数里面的特性
+            writable: false
+        })
+
+        // 在之前configurable为false的情况下，参数里的特性不允许修改
+        /*Object.defineProperty(obj, 'pname', {
+            configurable: true,
+            writable: true
+        })*/
+
+        delete obj.pname;       // 删除 pname 属性
+        obj.pname = '华为';     // 修改 pname 属性值
+        console.log(obj);   // {id: 1, pname: '小米', price: 10, num: 1000, color: 'blue'}
+
+
+
+    </script>
+</body>
+
+</html>

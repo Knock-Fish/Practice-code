@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>16-JavaScript-表单校验</title>
+</head>
+<body>
+<form action="http://www.baidu.com">
+    <input type="text" placeholder="请输入账号" name="userName">
+    <input type="password" placeholder="请输入密码" name="userPwd">
+    <input type="submit" value="注册">
+</form>
+<script>
+    /*
+    需求:
+    1.账号和密码必须大于等于6位
+    2.如果账号密码的长度不够就改变input输入框的背景颜色
+    3.如果用户输入的账号或者密码不符合需求, 那么就不能提交
+    */
+    let oSubmit = document.querySelector('input[type=submit]');
+    let oText = document.querySelector('input[type=text]');
+    let oPassword = document.querySelector('input[type=password]');
+    oSubmit.onclick = function () {
+        // console.log(oText.innerHTML);
+        // console.log(oText.innerText);
+        // console.log(oText.textContent);
+        console.log(oText.value.length);
+        if (oText.value.length < 6) {
+            oText.style.background = 'red';
+            return false;
+        } else {
+            oText.style.background = '#fff';
+        }
+        if (oPassword.value.length < 6) {
+            oPassword.style.background = 'red';
+            return false;
+        } else {
+            oPassword.style.background = '#fff';
+        }
+    }
+</script>
+</body>
+</html>

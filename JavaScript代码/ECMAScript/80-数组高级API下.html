@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>80-数组高级API下</title>
+    <script>
+        let arr = [1, 2, 4, 3, 8];
+        // 4.数组中的filter方法：将满足条件的元素添加到一个新的数组返回给我们
+        /*let array = arr.filter((value, index, array) => {
+            // console.log(value, index, array);
+            if (value % 2 === 0) {
+                return value;
+            }
+        });
+        console.log(array);*/
+
+        // 5.数组中的map方法：将满足条件的元素映射到一个新的数组返回给我们
+        /*let array = arr.map((value, index, array) => {
+            // console.log(value, index, array);
+            if (value % 2 === 0) {
+                return value;
+            }
+        });
+        console.log(array); // [undefined, 2, 4, undefined, 8]*/
+
+        // 6.数组中的sort方法：实现排序
+        arr.sort(function (a, b) {
+            // return a - b;
+            return b - a;
+        });
+        console.log(arr);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

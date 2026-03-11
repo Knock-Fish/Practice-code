@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!--命名空间 book2-->
+<mapper namespace="book2">
+
+<!--    <insert id="insertBook">-->
+<!--        &lt;!&ndash;#{} 里写的是POJO的属性名&ndash;&gt;-->
+<!--        insert into book (id, title, price, publication_time) values (#{id},#{title},#{price},#{publication_time})-->
+<!--    </insert>-->
+
+<!--    <delete id="deleteById">-->
+<!--        delete from book where id = #{id}-->
+<!--    </delete>-->
+
+<!--    <update id="updateByPOJO">-->
+<!--        update book-->
+<!--        set title=#{title}, price=#{price}, publication_time=#{publication_time}-->
+<!--        where id = #{id}-->
+<!--    </update>-->
+
+<!--    <select id="selectBookById" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where id=#{id}-->
+<!--    </select>-->
+
+    <select id="selectBookAll" resultType="com.mybatis.pojo.Book">
+        select id, title, price, publication_time from book;
+    </select>
+</mapper>

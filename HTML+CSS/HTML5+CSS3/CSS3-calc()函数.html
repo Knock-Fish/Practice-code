@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    .father{
+        width: 300px;
+        height: 200px;
+        background-color: pink;
+    }
+    .son{
+        /* calc() 括号里面可以使用 + - * / 来进行计算 */
+        width: calc(100% - 30px);
+        height: calc(100% - 150px);
+        background-color: red;
+    }
+</style>
+<body>
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</body>
+</html>

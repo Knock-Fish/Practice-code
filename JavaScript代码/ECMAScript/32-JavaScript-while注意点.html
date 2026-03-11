@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>32-JavaScript-while注意点</title>
+    <script>
+        // 1.什么是死循环？
+        // 条件表达式永远为真的循环结构称之为死循环。
+        /*while (true) {
+            console.log(123);
+        }*/
+        // 2.什么是循环体？
+        // 循环结构后面{}我们称之为循环体。
+
+        // 3.和if一样对于非布尔类型数据，会先转换为布尔类型然后再进行判断；
+        /*// while (null){
+        while (1){
+            console.log(123);
+        }*/
+
+        // 4.和if一样后面的{}是可以省略的，但是只有紧随其后的那条语句才会受到控制；
+        /*while (false)
+            console.log("语句A");
+            console.log("语句B");*/
+
+        // 5. ; 也代表是一条语句  不要在（）后面加上；
+        while (false); {
+            console.log("语句A");
+            console.log("语句B");
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

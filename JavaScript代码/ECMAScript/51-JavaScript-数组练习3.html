@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>50-JavaScript-数组练习2</title>
+    <script>
+        /*
+        4.需求：要求用户输入3个 0 ~ 9 之间的数，然后输出 0~9中哪些用户没有输入过的数
+        输入的格式：x,y,z  1,2,3
+        打印输出：0 4 5 6 7 8 9
+        * */
+        let str = prompt('请输入3个 0 ~ 9 之间的数');
+        let arr = str.split(','); // [1,2,3]
+        /*console.log(arr);
+        for (let i = 0; i <= 9; i++) {  // 0 1
+            if (arr[0] == i || arr[1] == i || arr[2] == i) {
+                continue;
+            }
+            console.log(i);
+        }*/
+        let newArray = new Array(10);
+        // [undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined]
+        // [undefined, 666      , 666       , 666   , undefined, undefined, undefined, undefined, undefined, undefined]
+        for (let i = 0; i < arr.length; i++) {
+            let str = arr[i];  // 1 2 3
+            newArray[str] = 666;
+        }
+        for (let i = 0; i < newArray.length; i++) {
+            if (newArray[i] !== 666) {
+                console.log(i);
+            }
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

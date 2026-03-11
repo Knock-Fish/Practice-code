@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Sname(uname, age){
+            this.uname = uname;
+            this.age = age;
+        }
+        // 很多情况下，需要手动的利用 constructor 这个属性指回 原来的构造函数
+        // Sname.prototype.say = function(){
+        //     console.log('你好');
+        // }
+        // Sname.prototype.act = function(){
+        //     console.log('跑步');
+        // }
+
+        Sname.prototype = {
+            // 如果修改了原来的原型对象，给原型对象赋值的是一个对象，则必须手动的利用 constructor指回原来的构造函数
+            constructor: Sname,
+            say: function(){
+                console.log('你好');
+            },
+            act: function(){
+                console.log('跑步');
+            }
+        }
+
+        let zs = new Sname('张三', 18);
+        let ls = new Sname('李四', 20);
+
+        console.log(Sname.prototype);
+        console.log(zs.__proto__);
+
+        console.log(Sname.prototype.constructor);
+        console.log(zs.__proto__.constructor);
+    </script>
+</body>
+</html>

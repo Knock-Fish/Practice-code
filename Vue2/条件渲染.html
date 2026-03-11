@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div v-show="a">Vue</div>
+        <h1>{{n}}</h1>
+
+        <template>
+            <div v-if="n == 1">1</div>
+            <div v-else-if="n == 2">2</div>
+            <div v-else-if="n == 3">3</div>
+            <div v-else-if="n == 4">4</div>
+            <div v-else>我是v-else</div>
+        </template>
+        <button @click="n++">点击n+1</button>
+    </div>
+
+
+    <script>
+        const vm = new Vue({
+            el:'#app',
+            data:{
+                n:0,
+                a:false     
+            }
+        });
+    </script>
+</body>
+</html>

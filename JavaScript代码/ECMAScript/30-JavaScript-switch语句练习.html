@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>30-JavaScript-switch语句练习</title>
+    <script>
+        /*
+        需求：要求用户输入一个0~100之间的数，然后进行分数范围判断；90~100：优秀 80-90：良好.....
+        * */
+        let str = prompt('请输入一个0~100之间的数');
+        console.log(typeof str);
+        let num = Number(str);
+        /*if (num >= 90 && num <= 100) {
+            alert("优秀")
+        } else if (num >= 80 && num <= 90) {
+            alert('良好')
+        } else if (num >= 70 && num <= 80) {
+            alert('中等')
+        } else if (num >= 60 && num <= 70) {
+            alert('及格')
+        } else {
+            alert("不及格")
+        }*/
+        let score = parseInt(num / 10);
+        switch (score) { // 90
+            case 9:
+                alert('优秀');
+                break;
+            case 8:
+                alert('良好');
+                break;
+            case 7:
+                alert('中等');
+                break;
+            case 6:
+                alert('及格');
+                break;
+            default:
+                alert('不及格');
+                break;
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

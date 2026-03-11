@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>47-JavaScript-数组常用的方法</title>
+    <script>
+        //         0  1  2  3  4
+        let arr = [1, 2, 3, 4, 5]; // 1-2-3-4-5
+        // 1.如何清空数组
+        // arr = [];
+        // arr.length = 0;
+        // arr.splice(0, arr.length);
+        // console.log(arr);
+
+        // 2.如何将数组转换为字符串；
+        // let str = arr.toString();
+        // console.log(str);
+
+        // 3.如何将数组转化为指定格式的字符串；
+        // join方法如果没有传递参数，那么相当于调用了toString()方法；
+        // join方法如果传递了参数，那么会将传递的参数作为元素和元素之间的连接符号；
+        // let str = arr.join('-');
+        // console.log(str);
+
+        // 4.如何将两个数组拼接成一个数组；
+        // 注意点：数组不能够通过加号来进行拼接，如果是加号拼接那么会先将数组转化为字符串然后再进行拼接；
+        // let arr2 = arr + arr1;
+        // let arr1 = [6, 7, 8];
+        // let arr2 = arr.concat(arr1);
+        // 注意点：扩展运算符写在等号的左边，那么会将等号右边剩余的元素打包成一个新的数组返回给扩展运算符后面的那个变量；
+        //         扩展运算符写在等号的右边，那么会将当前的数组中所有的数据解开，放在所在的位置；
+        // let arr2 = [...arr, ...arr1];
+        // console.log(arr2, typeof arr2);
+
+        // 5.如何将数组中的所有元素进行反转
+        // let res = arr.reverse();
+        // console.log(res);
+
+        // 6.如何截取数组中指定范围的元素；
+        // slice方法是包头不包尾（左闭右开）
+        // let res = arr.slice(1, 4);
+        // console.log(res);
+
+        // 7.如何查找元素在数组中的位置
+        // indexOf方法是从左往右进行查找，一旦找到元素就会立即停止查找，并且会将当前元素在数组中的索引号返回给我们；
+        // lastIndexOf方法是从右往左进行查找，一旦找到元素就会立即停止查找，并且会将当前元素在数组中的索引号返回给我们；
+        // let index = arr.indexOf(3);
+        // let index = arr.lastIndexOf(6);
+        // console.log(index);
+
+        // 8.如何判断数组中是否包含某一个元素；include
+        /*if (arr.indexOf(6) === -1) {
+            // 代表不包含这个元素
+            console.log("不包含这个元素");
+        }*/
+        // 可以通过includes来判断数组中是否包含某一个元素，如果包含那么会返回True，如果不包含那么返回false
+        /*let res = arr.includes(6);
+        console.log(res);*/
+
+        // 9.如何将数组中所有的元素替换为指定的元素
+        arr.fill(0);
+        console.log(arr);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

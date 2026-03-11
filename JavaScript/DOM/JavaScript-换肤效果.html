@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background: url("../imges/CaoYuan.jpg") no-repeat;
+            background-size: 100%;
+        }
+        li{
+            list-style: none;
+        }
+        .hf{
+            overflow: hidden;
+            margin: 100px auto;
+            background-color: white;
+            width: 410px;
+            padding-top: 3px;
+        }
+        .hf li{
+            float: left;
+            margin: 0 1px;
+            cursor: pointer;
+        }
+        .hf img{
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+<ul class="hf">
+    <li><img src="../imges/CaoYuan.jpg" alt=""></li>
+    <li><img src="../imges/HaiBian.jpg" alt=""></li>
+    <li><img src="../imges/Shan.jpg" alt=""></li>
+    <li><img src="../imges/ShuLin.jpg" alt=""></li>
+</ul>
+</body>
+<script>
+    let imgs = document.querySelector('.hf').querySelectorAll('img');
+    for(let i = 0;i < imgs.length; i++){
+        imgs[i].onclick = function () {
+            document.body.style.backgroundImage = 'url(' + this.src +')';
+        }
+    }
+</script>
+</html>

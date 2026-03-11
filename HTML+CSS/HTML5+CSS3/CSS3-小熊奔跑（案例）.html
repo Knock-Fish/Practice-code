@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            background-color: #0e1327;
+            overflow: hidden;
+        }
+        span {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: url("img/star.png") no-repeat;
+            background-size: 100% 100%;
+            animation: flash 0.6s alternate infinite;
+            position: absolute;
+            /*left: ;*/
+            /*top: ;*/
+        }
+        @keyframes flash {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        span:hover {
+            transform: scale(1.5) rotate(180deg) !important;
+            transition: all 0.6s;
+        }
+        .bg1{
+            float: left;
+            position: absolute;
+            z-index: 2;
+            width: 100%;
+            height: 336px;
+            margin-top: 450px;
+            background: url("img/bg1.png");
+            animation: bg1 40s linear forwards infinite;
+        }
+        .bg2{
+            position: absolute;
+            z-index: 1;
+            float: left;
+            margin-top: 220px;
+            width: 100%;
+            height: 569px;
+            background: url("img/bg2.png");
+        }
+        .bear{
+            float: left;
+            position: absolute;
+            z-index: 3;
+            width: 200px;
+            height: 100px;
+            margin-top: 620px;
+            background: url("img/bear.png") no-repeat;
+            overflow: hidden;
+            animation: bear 0.6s steps(8) infinite,bear_move 2s linear forwards;
+        }
+
+        @keyframes bear {
+            0%{}
+            100%{
+                background-position:-1600px,0;
+            }
+        }
+        @keyframes bear_move {
+            0%{
+                left: 0;
+            }
+            100%{
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+        }
+        @keyframes bg1 {
+            0%{
+                background-position: 0;
+            }
+            100%{
+                background-position: -3810px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="bg2"></div>
+    <div class="bg1"></div>
+    <div class="bear"></div>
+    <script>
+        for (let i = 0; i < 200; i++) {
+            // 1.创建星星的节点
+            let oSpan = document.createElement('span');
+            // 2.添加节点
+            document.body.appendChild(oSpan);
+            // 3.在网页可视区域中随机分布
+            let width = window.innerWidth;
+            let height = window.innerHeight;
+            let x = Math.random() * width;
+            let y = Math.random() * height;
+            oSpan.style.left = x + 'px';
+            oSpan.style.top = y + 'px';
+            // 4.随机大小
+            let scale = Math.random();
+            oSpan.style.transform = `scale(${scale})`;
+            // 5.随机动画延迟
+            let rate = Math.random();
+            oSpan.style.animationDelay = rate + 's';
+        }
+    </script>
+
+</body>
+</html>

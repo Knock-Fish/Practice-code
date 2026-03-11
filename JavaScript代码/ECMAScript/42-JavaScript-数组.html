@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>42-JavaScript-数组</title>
+    <script>
+        /*
+        1.什么是数组？
+        数组就是专门用来保存一组数据的；
+        注意点：和我们前面所学的Number/String/Boolean/Null/Undefined不同（基本数据类型）；
+                数组（Array）是引用数据类型（对象类型）
+        2.如何创建一个数组？
+        let 变量名称 = new Array(size);
+
+        3.如何操作数据
+        3.1 如何往数组中存储数据
+        变量名称[索引号] = 需要存储的数据；
+        3.2 如何获取数组中的数据
+        变量名称[索引号]
+        * */
+        // 需求：要求定义一个变量保存一个人的姓名
+        // 需求：要求定义变量保存一个班级所有人的姓名
+        /*let name1 = '小米';
+        let name2 = '小明';
+        let name3 = '小花';*/
+
+        let arr = new Array(3);
+        arr[0] = 'xiaomi';
+        arr[1] = 'xiaoming';
+        arr[2] = 'xiaohua';
+        console.log(arr);
+        console.log(arr[1]);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

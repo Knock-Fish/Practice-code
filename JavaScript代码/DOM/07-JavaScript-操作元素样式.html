@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>07-JavaScript-操作元素样式</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 300px;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+<div class="one two box">div盒子</div>
+<script>
+    let oDiv = document.querySelector('div');
+    // 1.设置元素样式
+    // 注意点：如果需要设置的属性是通过多个单词以及-连接起来的，那么在JS中需要转化为驼峰命名才能够设置样式；
+    //      通过JS设置的样式都是行内样式，会覆盖同名的css样式
+    // 设置样式的第一种方式
+    // oDiv.style.width = '500px';
+    // oDiv.style.height = '500px';
+    // oDiv.style.backgroundColor = 'red';
+    // oDiv.style.fontSize = '50px';
+    // 设置样式的第二种方式 className
+    // console.log(oDiv.className);
+    // oDiv.className = 'one two box';
+    // 设置样式的第三种方式 classList
+    // console.log(oDiv.classList);
+    // oDiv.classList.add('box');
+    // oDiv.classList.remove('two');
+
+    // 2.获取元素样式 getComputedStyle
+    // 默认情况下是不能够通过style属性去获取内嵌式设置的css样式；
+    // console.log(oDiv.style.width);
+    // 通过getComputedStyle能够获取到当前标签的所有的属性；
+    console.log(getComputedStyle(oDiv).width);
+    console.log(getComputedStyle(oDiv).height);
+    console.log(getComputedStyle(oDiv).backgroundColor);
+</script>
+</body>
+</html>

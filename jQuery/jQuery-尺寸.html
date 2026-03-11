@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jQuery/jQuery.js"></script>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            border: 15px solid red;
+            padding: 10px;
+            margin: 10px;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+
+    <script>
+        $(function(){
+            // $("div").width(200)      // 设置宽度为200px
+           console.log($("div").width())    // 获取宽度
+
+           //$('div').innerWidth(200)     // 设置宽度为200px
+           console.log($('div').innerWidth())   // 获取width + padding
+
+           console.log($('div').outerWidth())   // 获取width + padding + border
+
+           console.log($('div').outerWidth(true))   // 获取width + padding + border + margin
+        })
+    </script>
+</body>
+</html>

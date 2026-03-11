@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>55-JavaScript-offsetParent</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .grand-father{
+            width: 300px;
+            height: 300px;
+            margin-top: 100px;
+            margin-left: 100px;
+            background: deeppink;
+            overflow: hidden;
+            /*position: relative;*/
+        }
+        .father{
+            width: 200px;
+            height: 200px;
+            margin-top: 100px;
+            margin-left: 100px;
+            background: blue;
+            overflow: hidden;
+            /*position: relative;*/
+        }
+        .son{
+            width: 100px;
+            height: 100px;
+            margin-top: 100px;
+            margin-left: 100px;
+            background: red;
+        }
+    </style>
+</head>
+<body>
+<div class="grand-father">
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</div>
+<script>
+    // offsetParent
+    // 获取具有定位的第一个祖先元素
+    // 如果祖先元素都没有设置定位，那么获取到的就是body
+    let oSon = document.querySelector('.son');
+    oSon.onclick = function () {
+        console.log(oSon.offsetParent);
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        img{
+            width: 313px;
+            height: 357px;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <img src="../imges/th.gif" alt="">
+    <script>
+        let oImg = document.querySelector('img');
+        document.onmousemove = function (e) {
+            let x = e.pageX;
+            let y = e.pageY;
+            console.log('x坐标是' + x,'y坐标是' + y);
+            oImg.style.left = x - parseInt(getComputedStyle(oImg).width) / 2 + 'px';
+            oImg.style.top = y - parseInt(getComputedStyle(oImg).height) / 2 + 'px';
+        }
+    </script>
+</body>
+</html>

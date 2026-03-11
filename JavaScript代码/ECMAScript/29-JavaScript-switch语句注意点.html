@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>29-JavaScript-switch语句注意点</title>
+    <script>
+        // 1.case判断的是===,不是==；
+        /*let num = 123;
+        switch (num) {
+            case '123':
+                console.log("字符串的123");
+                break;
+            case 123:
+                console.log("数值的123");
+                break;
+            default:
+                console.log("other");
+                break;
+        }*/
+
+        // 2.()中可以是常量、变量、表达式
+        /*let num = 123;
+        switch (122 + 1) {
+            case '123':
+                console.log("字符串的123");
+                break;
+            case 123:
+                console.log("数值的123");
+                break;
+            default:
+                console.log("other");
+                break;
+        }*/
+
+        // 3.case后面可以是常量、变量、表达式；
+        // 4.break的作用是立即结束整个switch语句；
+        // 在switch语句中一旦case或者default被匹配成功了，那么其他的case和default都会失效；
+        let num = 123;
+        switch (122 + 1) {
+            default:
+                console.log("other");
+                break;
+            case 1234:
+                console.log("字符串的123");
+                break;
+            // case num:
+            case "123":
+                console.log("数值的123");
+                break;
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

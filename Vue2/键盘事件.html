@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <!--只有在‘key’是'Enter'时调用‘vm.submit() 或 是 'Esc' 时调用‘vm.clearInput()’-->
+        <input @keyup.enter="submir" @keyup.esc="clearInput">
+    </div>
+
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        const vm = new Vue({
+            el: '#app',
+            data: {
+
+            },
+            methods: {
+                submir(){
+                    console.log('按下了enter键')
+                },
+                clearInput(e){
+                    console.log(`按下了esc键，值是${e.target.value}`)
+                    e.target.value = ''
+                }
+            },
+        });
+    </script>
+</body>
+
+</html>

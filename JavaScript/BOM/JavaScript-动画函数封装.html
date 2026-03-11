@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+<button>开始</button>
+<div></div>
+
+
+    <script>
+        // 给不同的元素指定不同的定时器
+        // obj目标对象 target目标位置
+        function animate(obj,target) {
+            //clearInterval(obj.timer);
+            obj.timer = setInterval(function () {
+                if (obj.offsetLeft >= target) {
+                    clearInterval(obj.timer);
+                }
+                obj.style.left = obj.offsetLeft + 10 + 'px';
+            },30);
+        }
+        let div = document.querySelector('div');
+        let btn = document.querySelector('button');
+        btn.addEventListener('click',function(){
+            animate(div,400);
+        })
+        
+    </script>
+</body>
+</html>

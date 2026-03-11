@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="checkbox">
+    <script>
+        // 使用var
+        // var num = 10;
+        // if (true) {
+        //     console.log(num);	// 10
+        //     var num = 20;
+        // }
+
+        // console.log(p)
+        // const p = {
+        //     name:'zs'
+        // }
+
+        // var name = "zs";
+        // console.log(window.name);
+        // console.log(globalThis.name);
+
+        // let age = 18;
+        // console.log(window.age);		// zs
+        // console.log(globalThis.age);	// zs
+
+        // 使用 var
+        let arr = [];
+        for (var i = 0; i < 2; i++) {
+            arr[i] = function () {
+                console.log(i);
+            }
+        }
+        arr[0]();	// 2
+        arr[1]();	// 2
+    </script>
+</body>
+
+</html>

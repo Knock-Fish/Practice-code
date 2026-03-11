@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            margin: 200px auto;
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+<div>
+    我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,我是内容,
+</div>
+    <script>
+        // scroll系列
+        let div = document.querySelector('div');
+        console.log('盒子实际宽度：' + div.scrollWidth);
+        console.log('盒子实际高度：' + div.scrollHeight);
+        // scroll滚动事件当滚动条发生变化会触发的事件
+        div.addEventListener('scroll',function () {
+            console.log('盒子卷去头部的上侧距离' + div.scrollTop);
+        });
+    </script>
+</body>
+</html>
+

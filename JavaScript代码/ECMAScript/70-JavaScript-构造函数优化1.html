@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>70-JavaScript-构造函数优化1</title>
+    <script>
+       /* function mySay() {
+            console.log('hello world');
+        }*/
+       let obj = {
+           mySay: function () {
+               console.log('hello world');
+           }
+       };
+       // console.log(obj.mySay === obj.mySay);
+        function Person(myName, myAge) {
+            this.name = myName;
+            this.age = myAge;
+            // this.say = mySay;
+            this.say = obj.mySay;
+        }
+        let person1 = new Person('zs', 33);
+        let person2 = new Person('ls', 44);
+        console.log(person1.say === person2.say);  // true
+        /*
+        当前这种方式缺点：
+        1.阅读性降低；
+        2.污染全局的命名空间
+        * */
+
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>

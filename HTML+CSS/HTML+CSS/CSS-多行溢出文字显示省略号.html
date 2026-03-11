@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 100px;
+            height: 45px;
+            background-color: skyblue;
+            overflow: hidden;
+            /*弹性伸缩盒子模型显示*/
+            text-overflow: ellipsis;
+
+            /*限制在一个块元素显示的文本的行数*/
+            display: -webkit-box;
+            /*限制在一个块元素显示的文本的行数*/
+            -webkit-line-clamp: 2;
+            /*设置或检索伸缩和对象的子元素的排列方式*/
+            -webkit-box-orient: vertical;
+        }
+    </style>
+</head>
+<body>
+    <div>我是一个div盒子，我是一个div盒子</div>
+</body>
+</html>
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        ul li{
+            float: left;
+            position: relative;
+            width: 150px;
+            height: 200px;
+            list-style: none;
+            border: 1px solid red;
+            margin-left: -1px;   /*让边框重叠*/
+        }
+
+        /*ul li:hover{
+            !*如果盒子没有定位，则鼠标经过添加相对定位即可*!
+            position: relative;
+            border: 1px solid blue;
+        }*/
+
+        ul li:hover{
+            /*如果li都有定位，则添加z-index提高层级*/
+            z-index: 1;
+            border: 1px solid blue;
+        }
+
+    </style>
+</head>
+<body>
+<div>
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+    </ul>
+</div>
+</body>
+</html>

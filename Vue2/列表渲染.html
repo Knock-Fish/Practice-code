@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <ul>
+            <!-- 遍历数组 -->
+            <li v-for="(p,index) in persons" :key="p.id">   <!--括号可省略（不建议）-->
+                {{p.id}}-{{p.name}}-{{p.age}}
+            </li>
+        </ul>
+
+        <ul>
+            <!-- 遍历对象 -->
+            <li v-for="(value, k) of car" :key="value.id">     <!--for in 和 for of 一样-->
+                {{k}}-{{value}}
+            </li>
+        </ul>
+
+        <ul>
+            <!-- 遍历字符串 -->
+            <li v-for="(char, index) in str" :key="char.id">     <!--for in 和 for of 一样-->
+                {{index}}-{{char}}
+            </li>
+        </ul>
+
+        <ul>
+            <!-- 遍历指定次数 -->
+            <li v-for="(number, index) in 5" :key="number.id">     <!--for in 和 for of 一样-->
+                {{index}}-{{number}}
+            </li>
+        </ul>
+    </div>
+    <script>
+        const vm = new Vue({
+            el:'#app',
+            data:{
+                persons:[
+                    {id:'01', name:'张三',age:18},
+                    {id:'02', name:'李四',age:20},
+                    {id:'03', name:'王五',age:21}
+                ],
+                car:{
+                    name:'宝马',
+                    price:'100万',
+                    color:'黑色'
+                },
+                str:'HelloWorld',
+            }
+        });
+    </script>
+</body>
+</html>

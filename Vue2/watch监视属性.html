@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <h2>今天天气是{{info}}</h2>
+        <button @click="isWeather = !isWeather">切换天气</button>
+    </div>
+
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        const vm = new Vue({
+            el: '#app',
+            data: {
+                isWeather: true,
+            },
+            computed: {
+                info() {
+                    return this.isWeather ? '炎热的' : '凉爽的'
+                }
+            },
+            watch: {
+                // 监视info属性的变化
+                info: {
+                    immediate: true,
+                    handler(newVal, oldVal) {
+                        console.log(`新：${newVal}，旧：${oldVal}`)
+                    }
+                },
+                // 监视isWeather属性的变化
+                isWeather: {
+                    immediate: true,
+                    handler(newVal, oldVal) {
+                        console.log(`新：${newVal}，旧：${oldVal}`)
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

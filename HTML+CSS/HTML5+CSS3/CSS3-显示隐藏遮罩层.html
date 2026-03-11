@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .pic{
+            position: relative;
+            width: 240px;
+            height: 360px;
+            margin: 30px auto;
+        }
+        .pic img{
+            width: 240px;
+            height: 360px;
+        }
+        .pic::before{
+            content: '';
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 240px;
+            height: 360px;
+            background: rgba(0,0,0,.4) url(img/th.gif) no-repeat center;
+        }
+        .pic:hover::before{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="pic">
+        <img src="img/123.jpg" alt="">
+    </div>
+</body>
+</html>

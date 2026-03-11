@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>58-JavaScript-函数形参默认值</title>
+    <script>
+        // function getSum(a, b) {
+        //     // 在ES6之前可以通过逻辑或来指定形参的默认值
+        //     // 条件A || 条件B
+        //     // 如果条件A不成立，那么就返回条件B
+        //     // 如果条件A成立，那么就返回条件A
+        //     a = a || 1;
+        //     b = b || 2;
+        //     console.log(a, b);
+        // }
+        // let res = getSum(3, 4);
+        // console.log(res);
+
+        //在ES6开始之后，我们可以直接在形参后面通过 = 指定默认值
+        function getSum(a = 1, b = 2) {
+            console.log(a, b);
+        }
+        getSum();
+    </script>
+</head>
+<body>
+
+</body>
+</html>

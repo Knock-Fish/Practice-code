@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    /*// 字符串对象 根据字符返回位置   .indexOf('要查找的字符',[起始的位置])
+    let str = 'Hello,world';
+   console.log(str.indexOf('l'));   // 2
+   console.log(str.indexOf('l',4)); // 9    从索引号是 4的位置开始往后查找*/
+
+
+    // 根据位置返回字符
+    // charAt(index) 根据位置返回字符
+        let str = 'Hello,world';
+       console.log(str.charAt(3));
+       // 遍历所有的字符
+        for (let i = 0; i < str.length; i++){
+            console.log(str.charAt(i));
+        }
+    // charCodeAt(index) 返回相应索引号的字符ASCII值 目的：判断用户按下了哪个键
+       console.log(str.charCodeAt(0)); // 72
+    // str[index]
+       console.log(str[0]); // H
+</script>
+</body>
+</html>

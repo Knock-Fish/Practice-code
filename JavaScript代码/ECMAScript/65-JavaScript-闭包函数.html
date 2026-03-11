@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>65-JavaScript-闭包函数</title>
+    <script>
+        /*
+        1.什么是闭包函数？
+        闭包函数就是在一个函数内部中创建了另外的一个函数，通过另一个函数访问了这个函数中的局部变量；
+        * */
+        function test() {
+            let num = 0;
+            let say = function () {
+                return ++num;
+            };
+            return say;
+        }
+        let say = test();
+        console.log(say()); // 1
+        console.log(say()); // 2
+    </script>
+</head>
+<body>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>67-JavaScript-楼层效果</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+        }
+        ul{
+            width: 100%;
+            height: 100%;
+        }
+        ul>li{
+            list-style: none;
+            width: 100%;
+            height: 100%;
+            font-size: 100px;
+            text-align: center;
+        }
+        ol{
+            position: fixed;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        ol>li{
+            list-style: none;
+            width: 100px;
+            line-height: 40px;
+            text-align: center;
+            border: 1px solid #000;
+        }
+        .selected{
+            background: deepskyblue;
+        }
+    </style>
+</head>
+<body>
+<ul>
+    <li>我是第1层</li>
+    <li>我是第2层</li>
+    <li>我是第3层</li>
+    <li>我是第4层</li>
+    <li>我是第5层</li>
+</ul>
+<ol>
+    <li class="selected">第1层</li>
+    <li>第2层</li>
+    <li>第3层</li>
+    <li>第4层</li>
+    <li>第5层</li>
+</ol>
+<script>
+    // 1.分别给每一层设置背景颜色
+    let ulLis = document.querySelectorAll('ul>li');
+    let colorArr = ['red', 'blue', 'green', 'pink', 'skyblue'];
+    for (let i = 0; i < colorArr.length; i++) {
+        ulLis[i].style.backgroundColor = colorArr[i];
+    }
+    // 2.点击楼层按钮切换激活状态
+    let olLis = document.querySelectorAll('ol>li');
+    let currentItem = olLis[0];
+    // 获取楼层的高度
+    let offsetHeight = window.innerHeight;
+    let timenId = null;
+    for(let i = 0; i < olLis.length; i++) {
+        olLis[i].onclick = function () {
+            currentItem.className = '';
+            this.className = 'selected';
+            currentItem = this;
+            clearInterval(timenId);
+            timenId = setInterval(() => {
+                // 1.获取初始的位置
+                let begin = document.documentElement.scrollTop;
+                // 2.获取滚动之后的位置
+                let target = i * offsetHeight;
+                // 3.设置滚动的步长
+                let step = (target - begin) * 0.3;
+                begin += step;
+                // 4.判断是否到达位置
+                if (Math.abs(Math.floor(step)) <= 0.5) {
+                    // begin = target;
+                    clearInterval(timenId);
+                    document.documentElement.scrollTop = i * screenHeight;
+                    return;
+                }
+                // window.scrollTo(0, begin);
+                document.documentElement.scrollTop = begin;
+            }, 20);
+        }
+    }
+</script>
+</body>
+</html>

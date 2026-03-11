@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>43-JavaScript-数组注意点</title>
+    <script>
+        // 1.和其他编程语言不同，如果数组对应的索引中没有保存数据，那么存储的是undefined
+        /*let arr = new Array(3);
+        console.log(arr[0]);*/
+
+        // 2.和其他编程语言不同,JavaScript中访问了数组中不存在的索引不会报错，会返回undefined
+        /*let arr = new Array(3);
+        console.log(arr[666]);*/
+
+        // 3.和其他编程语言不同,当JavaScript中数组的存储空间不够的时候会自动扩容
+        /*let arr = new Array(3);
+        arr[0] = 0;
+        arr[1] = 1;
+        arr[2] = 2;
+        arr[3] = 3;
+        console.log(arr);*/
+
+        // 4.和其他编程语言不同,JavaScript的数组中可以存储不同类型的数据；
+        // let arr = new Array(3);
+        // arr[0] = 0;
+        // arr[1] = 'a';
+        // arr[2] = null;
+        // arr[3] = true;
+        // console.log(arr);
+
+        // 5.创建数组的其他方式
+        // 5.1 通过构造函数创建数组
+        // let 变量名称 = new Array(size);
+        // let 变量名称 = new Array();
+        // let 变量名称 = new Array(data1, data2, ...);
+        // let arr = new Array(1, 2, 3);
+        // console.log(arr);
+
+        // 5.2 通过字面量创建数组
+        // let 变量名称 = [];
+        let arr = [1, 'a', true];
+        console.log(arr);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

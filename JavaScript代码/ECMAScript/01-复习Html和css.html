@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>01-复习html和css</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+			}
+			ul {
+				width: 600px;
+				height: 600px;
+				margin: 100px auto;
+				/* 清除列表样式 */
+				list-style: none;
+				/* 设置元素边框 border: 边框大小 边框样式 边框颜色 */
+				border: 1px solid blue;
+				/* 溢出隐藏 */
+				overflow: hidden;
+				/*position: relative;*/
+				/*将当前元素（盒子）设置为伸缩容器  主轴的方向默认为水平方向，侧轴的方向默认为竖直方向*/
+				/*伸缩容器中的伸缩项默认从主轴的起点向主轴的终点依次排版布局*/
+				display: flex;
+				/*修改主轴的方向*/
+				flex-direction: row;
+				/*修改主轴的对齐方式*/
+				/*justify-content: flex-start;*/
+				/*修改侧轴的对齐方式*/
+				/*align-items: flex-start;*/
+				/*设置是否换行*/
+				/*flex-wrap: wrap;*/
+				/*设置换行之后在侧轴方向上的对齐方式*/
+				/*align-content: space-around;*/
+			}
+			li {
+				/* 设置字体大小 */
+				font-size: 30px;
+				/* 设置字体颜色 */
+				color: red;
+				/* 设置样式为斜体 */
+				font-style: italic;
+				/* 设置文本的修饰为下划线 */
+				text-decoration: underline;
+				/* 设置元素的宽度 */
+				/*width: 300px;*/
+				/* 设置元素的高度 */
+				height: 100px;
+				/* 设置文本的对齐方式 为居中对齐   left、right、center */
+				text-align: center;
+				/* 设置行高与盒子的高度一样，实现上下居中对齐 */
+				line-height: 100px;
+				/* 设置元素的背景颜色 */
+				background-color: pink;
+				/* 设置元素的类型转换，转换为行内块元素 */
+				/*display: inline-block;*/
+				/* 设置浮动为左浮动 */
+				/*float: left;*/
+			}
+			/* li:nth-of-type(4) {
+            float: none;
+            height: 0;
+            visibility: hidden;
+            clear: both;
+        } */
+			/* 伪元素清除浮动 */
+			/*ul::after {
+            content: '';
+            display: block;
+            height: 0;
+            visibility: hidden;
+            clear: both;
+        }*/
+			/* 通过:nth-of-type(n)选中所有li中的第n个li */
+			li:nth-of-type(1) {
+				background-color: pink;
+				flex: 1;
+			}
+			li:nth-of-type(2) {
+				background-color: skyblue;
+				/* 设置相对定位 */
+				/*position: relative;
+				left: 100px;
+				top: -100px;*/
+				/*position: absolute;
+				left: 100px;
+				top: 0;*/
+				flex: 2;
+			}
+			li:nth-of-type(3) {
+				background-color: gold;
+				/*position: relative;
+				left: 200px;
+				top: -200px;*/
+				/*position: absolute;
+				left: 200px;
+				top: 0;*/
+				/*position: fixed;
+				right: 5%;
+				top: 50%;*/
+				flex: 3;
+			}
+		</style>
+	</head>
+	<body>
+		<ul>
+			<li>1</li>
+			<li>2</li>
+			<li>3</li>
+			<!--    <li></li>-->
+		</ul>
+<!--		p{$}*100-->
+	</body>
+</html>
+
+<!--
+tab键：补全标签
+li*5
+ul>li{111}*3
+ul>li{$}*3
+
+1.元素类型 display
+1.1 行内元素 inline：所有的元素都会在一行上面显示，并且不能够设置元素的宽度和高度；span、i、a、o、em
+1.2 块级元素 block：元素会独自占有一行，能够设置元素的宽度和高度；div、h1-h6、ul、ol、li、p
+1.3 行内块元素 inline-block：所有的元素都会在一行上面显示，能够设置元素的宽度和高度。img、input
+
+2.浮动 float: left / right
+特点：可以设置元素横向的排列方式（从左往右、从右往左）、设置了浮动的元素相当于转化为了行内块元素、脱离标准流；
+清除浮动：额外标签法、伪元素清除浮动、可以给父元素添加overflow: hidden;
+
+3.定位 position
+3.1 相对定位 relative：相对自身的位置进行定位，不会脱离标准流、保留原有的位置；
+3.2 绝对定位 absolute：相对具有定位的父元素进行定位的，脱离标准流、不会保留原有的位置； 子绝父相
+3.3 固定定位 fixed：固定到页面中的某一个位置，不会随着页面的滚动而改变原有的位置；
+left right top bottom
+
+4.伸缩布局
+4.1 主轴的方向
+flex-direction: 修改主轴的方向
+取值：
+row: 默认取值 里面的伸缩项从左往右依次排版布局
+row-reverse：里面的伸缩项从右往左依次排版布局
+column：里面的伸缩项从上往下依次排版布局
+column-reverse：里面的伸缩项从下往上依次排版布局
+注意点：主轴和侧轴的方向永远是十字交叉的
+4.2 主轴的对齐方式
+justify-content: 修改主轴的对齐方式
+取值：
+flex-start: 默认取值，将设置排版好的伸缩项与主轴的起点对齐；
+flex-end:将设置排版好的伸缩项与主轴的终点对齐；
+center:将设置排版好的伸缩项与主轴的中点对齐；
+space-between: 左右两个伸缩项与主轴的起点和终点对齐，将剩余的空间平均分配到两个伸缩项中间；
+space-around: 将剩余的空间平均分配到每个伸缩项的左右两侧；
+4.3 侧轴的对齐方式
+align-items: 修改侧轴的对齐方式
+取值：
+flex-start:默认取值，将设置排版好的伸缩项与侧轴的起点对齐；
+flex-end:将设置排版好的伸缩项与侧轴的终点对齐；
+center:将设置排版好的伸缩项与侧轴的中点对齐；
+baseline:
+stretch:
+4.4 换行
+注意点：默认情况下如果伸缩容器放不下所有的伸缩项，那么系统会等比的压缩所有的伸缩项，以便于能够放满整个伸缩容器；
+flex-wrap: 专门来控制放不下的伸缩项是否换行
+取值：
+nowrap：默认取值，不换行
+wrap：换行
+wrap-reverse：换行之后整体翻转
+4.5 换行之后对齐方式
+align-content:设置换行之后的对齐方式。
+取值：
+stretch：默认取值，换行之后以行为单位进行拉伸，拉伸的部分以空白填充，填充之后的所有伸缩项的高度之和能够放满整个容器；
+flex-start:将设置排版好的伸缩项与侧轴的起点对齐；
+flex-end:将设置排版好的伸缩项与主轴的终点对齐；
+center:将设置排版好的伸缩项与主轴的中间点对齐；
+space-between:两端对齐
+space-around:环绕对齐
+-->

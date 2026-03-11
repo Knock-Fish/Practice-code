@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <div>我是div</div>
+    <span>我是span</span>
+    <ul>
+        <li>我是li</li>
+        <li>我是li</li>
+        <li>我是li</li>
+        <li>我是li</li>
+    </ul>
+    <ol>
+        <li>我是li</li>
+        <li>我是li</li>
+        <li>我是li</li>
+        <li>我是li</li>
+    </ol>
+    <div class="demo">
+        <div class="box">
+            <div class="abc"></div>
+        </div>
+    </div>
+    <script>
+         // // DOM 提供的方法（API）获取
+        let ul = document.querySelector('ul');
+        let lis = ul.querySelectorAll('li');
+         // 子节点 childNode 获取所有的子节点，包含 元素节点 文本节点（包括换行）等等
+         console.log(ul.childNodes);
+         console.log(ul.childNodes[0].nodeType);     // 输出结果：3
+         console.log(ul.childNodes[1].nodeType);     // 输出结果：1
+    </script>
+
+
+
+<script>
+
+
+        //  // 如果只获取元素节点，则需要专门的处理
+        //  for (let i = 0; ul.childNodes.length; i++){
+        //      if (ul.childNodes[i].nodeType == 1){
+        //          console.log(ul.childNodes[i]);
+        //      }
+        //  }
+
+
+
+
+         // // DOM 提供的方法（API）获取
+        // let ul = document.querySelector('ul');
+        // let lis = ul.querySelectorAll('li');
+        // // 子节点 children 获取所有的元素节点
+        // console.log(ul.children);
+    </script>
+
+
+</body>
+</html>

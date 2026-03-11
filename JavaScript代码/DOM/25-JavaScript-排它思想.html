@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>25-JavaScript-排它思想</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+			}
+			ul {
+				width: 400px;
+				border: 1px solid #000;
+				margin: 100px auto;
+			}
+			.current {
+				background: red;
+			}
+		</style>
+	</head>
+	<body>
+		<ul>
+			<li class="current">我是第1个li</li>
+			<li>我是第2个li</li>
+			<li>我是第3个li</li>
+			<li>我是第4个li</li>
+			<li>我是第5个li</li>
+		</ul>
+		<script>
+			/*
+    1.什么是排它思想?
+    清除其它非选中元素的样式, 只设置当前选中元素样式
+    */
+		let oLis = document.querySelectorAll('li');
+		let preIndex = 0;
+		for (let i = 0; i < oLis.length; i++) {
+			oLis[i].onclick = function () {
+				// 清除所有标签的样式
+				/*for (let j = 0; j < oLis.length; j++) {
+					oLis[j].className = '';
+				}*/
+				// 清除上一次选中的选项卡的样式
+				oLis[preIndex].className = '';
+				// 再设置当前点击选项卡的样式
+				this.className = 'current';
+				preIndex = i;
+			}
+		}
+		</script>
+	</body>
+</html>

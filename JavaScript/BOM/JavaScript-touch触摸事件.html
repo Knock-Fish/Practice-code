@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div{
+        width: 50px;
+        height: 50px;
+        background-color: red;
+    }
+</style>
+<body>
+    <div></div>
+    <script>
+        window.onload=function(){
+            // 获取DOM元素
+            var div = document.querySelector('div');
+            // 添加开始触摸事件：当手指触摸屏幕时触发
+            div.addEventListener('touchstart',function(){
+                console.log('touchstart');
+            });
+
+            // 添加手指滑动事件：当手指在屏幕上滑动时触发
+            div.addEventListener('touchmove',function(){
+                console.log('touchmove');
+            });
+
+            // 添加触摸结束事件：当手指离开屏幕时触发
+            div.addEventListener('touchend',function(){
+                console.log('touchend');
+            });
+
+            // 添加触摸意外中断事件
+            div.addEventListener('touchcancel',function(){
+                console.log('touchcancel');
+            });
+        };
+    </script>
+</body>
+</html>

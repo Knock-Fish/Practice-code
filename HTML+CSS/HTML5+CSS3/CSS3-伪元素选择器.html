@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            line-height: 200px;
+            background-color: skyblue;
+        }
+        /*content必须写*/
+        div::before{
+            content: '我是';
+        }
+        div::after{
+            content: '盒子';
+        }
+    </style>
+</head>
+<body>
+    <div>div</div>
+</body>
+</html>
+

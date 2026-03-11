@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f0af1052-37cd-4dc4-bc4e-48106b82bec2" name="Default Changelist" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="2L52MXmBVNOOJZa3BzmkqQ4tORd" />
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../JavaScript" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="nodejs_package_manager_path" value="npm" />
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f0af1052-37cd-4dc4-bc4e-48106b82bec2" name="Default Changelist" comment="" />
+      <created>1675146575467</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1675146575467</updated>
+      <workItem from="1675146576585" duration="8692000" />
+      <workItem from="1675161650058" duration="3237000" />
+      <workItem from="1675172020274" duration="7926000" />
+      <workItem from="1675229365500" duration="10975000" />
+      <workItem from="1675259051361" duration="2171000" />
+      <workItem from="1675315431905" duration="7992000" />
+      <workItem from="1675336144196" duration="1930000" />
+      <workItem from="1675350185649" duration="2098000" />
+      <workItem from="1675398747541" duration="5891000" />
+      <workItem from="1675416906794" duration="2718000" />
+      <workItem from="1675422377854" duration="2015000" />
+      <workItem from="1675433625152" duration="842000" />
+      <workItem from="1675435225504" duration="1310000" />
+      <workItem from="1675658670777" duration="37000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+</project>

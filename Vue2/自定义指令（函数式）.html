@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <h2>{{name}}</h2>
+        <h2>n放大10倍后的值：<span v-big="n"></span></h2>
+    </div>
+    <script src="./vuejs/vue.js"></script>
+    <script>
+        new Vue({
+            el: '#app',
+            data: {
+                // 如果修改name的值，big函数所在的模板被重新解析时会重新调用big函数
+                name:'张三',
+                n:1
+            },
+            directives:{
+                // 指令与元素成功绑定时，big函数就会被调用
+                // 指令所在的模板被重新解析时，big函数也会被调用
+                big(element,binding){
+                    element.innerText = binding.value * 10
+                    // console.dir(element)
+                    // console.log(element,binding)
+                    console.log('big函数被调用')
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

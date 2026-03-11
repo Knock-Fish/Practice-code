@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>54-JavaScript-获取元素位置其它方式</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .father{
+            width: 200px;
+            height: 200px;
+            margin-top: 100px;
+            margin-left: 100px;
+            background: blue;
+            overflow: hidden;
+            /*position: relative;*/
+        }
+        .son{
+            width: 100px;
+            height: 100px;
+            margin-top: 100px;
+            margin-left: 100px;
+            background: red;
+        }
+    </style>
+</head>
+<body>
+<div class="father">
+    <div class="son"></div>
+</div>
+<script>
+    let father = document.querySelector('.father');
+    let son = document.querySelector('.son');
+    // 1.通过style属性获取
+    // 只能够获取行内样式设置的外边距或者left；
+    /*father.style.marginLeft = '200px';
+    console.log(father.style.marginLeft);*/
+
+    // 2.offsetLeft/offsetTop
+    // 获取元素距离第一个定位祖先元素的偏移位
+    // 如果没有祖先元素是定位的，那么就是获取到body的偏移位；
+    son.onclick = function () {
+        console.log(son.offsetLeft, son.offsetTop);
+    }
+</script>
+</body>
+</html>

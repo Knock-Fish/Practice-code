@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <div></div>
+    <script>
+        let div = document.querySelector('div');
+        let str = location.search.substr(1);
+        let arr = str.split('=');
+        div.innerHTML = arr[1] + '欢迎您';
+    </script>
+</body>
+</html>

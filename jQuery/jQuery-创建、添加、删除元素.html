@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jQuery/jQuery.js"></script>
+</head>
+<body>
+    <ul>
+        <li>原来的li</li>
+        <li>第二个li</li>
+    </ul>
+    <div class="box"></div>
+    <script>
+        $(function(){
+        // 创建元素
+        let li = $("<li>创建的li</li>");
+
+        // 添加元素
+        // 内部添加
+        //$("ul").append(li);     // 内部添加并且放到内容的末尾
+        //$("ul").prepend(li);    // 内部添加并且放到内容的最前面
+
+        // 外部添加
+        $("div").after("<div>123<div>")
+
+        // 删除元素
+        //$("ul").remove();
+        //$("ul").empty('li');
+        $("ul").html('');
+        })
+
+
+
+
+    </script>
+</body>
+</html>

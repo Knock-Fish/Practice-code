@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    // continue 关键字 退出本次(当前次数的循环) 继续执行剩余次数循环
+    for (let i = 1;i <= 5; i++){
+        if(i == 3){
+            continue; // 只要遇见 continue就退出本次循环 直接眺到 i++
+        }
+        console.log(i); // 1 2 4 5
+    }
+</script>
+</body>
+</html>

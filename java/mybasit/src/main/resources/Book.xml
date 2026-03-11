@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!--<mapper namespace="book">-->
+
+<!--&lt;!&ndash;    <insert id="insertBook">&ndash;&gt;-->
+<!--&lt;!&ndash;        &lt;!&ndash;#{} 里写的是POJO的属性名&ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;        insert into book (id, title, price, publication_time) values (#{id},#{title},#{price},#{publication_time})&ndash;&gt;-->
+<!--&lt;!&ndash;    </insert>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    <delete id="deleteById">&ndash;&gt;-->
+<!--&lt;!&ndash;        delete from book where id = #{id}&ndash;&gt;-->
+<!--&lt;!&ndash;    </delete>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    <update id="updateByPOJO">&ndash;&gt;-->
+<!--&lt;!&ndash;        update book&ndash;&gt;-->
+<!--&lt;!&ndash;        set title=#{title}, price=#{price}, publication_time=#{publication_time}&ndash;&gt;-->
+<!--&lt;!&ndash;        where id = #{id}&ndash;&gt;-->
+<!--&lt;!&ndash;    </update>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    <select id="selectBookById" resultType="com.mybatis.pojo.Book">&ndash;&gt;-->
+<!--&lt;!&ndash;        select * from book where id=#{id}&ndash;&gt;-->
+<!--&lt;!&ndash;    </select>&ndash;&gt;-->
+
+<!--&lt;!&ndash;    <select id="selectBookAll" resultType="com.mybatis.pojo.Book">&ndash;&gt;-->
+<!--&lt;!&ndash;        select id, title, price, publication_time from book;&ndash;&gt;-->
+<!--&lt;!&ndash;    </select>&ndash;&gt;-->
+<!--</mapper>-->
+<mapper namespace="com.mybatis.mapper.BookMapper">
+<!--    <select id="selectByTitle" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where title = #{title}-->
+<!--    </select>-->
+<!--    <select id="selectById" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where id = #{id}-->
+<!--    </select>-->
+<!--    <select id="selectByPrice" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where price = #{price}-->
+<!--    </select>-->
+<!--    <select id="selectByPublicationTime" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where publication_time = #{publication_time}-->
+<!--    </select>-->
+<!--    <select id="selectByParamMap" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where title = #{title} and price = #{price}-->
+<!--    </select>-->
+<!--    <select id="selectByTitleAndPrice" resultType="com.mybatis.pojo.Book">-->
+<!--        &lt;!&ndash; select * from book where title = #{arg0} and price = #{arg1} &ndash;&gt;-->
+<!--        &lt;!&ndash; select * from book where title = #{param1} and price = #{param2} &ndash;&gt;-->
+<!--        select * from book where title = #{arg0} and price = #{param2}-->
+<!--    </select>-->
+<!--    <select id="selectByTitleAndPrice" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where title = #{title} and price = #{price}-->
+<!--    </select>-->
+<!--    <select id="selectByMultiCondition" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book where 0 = 0-->
+<!--        <if test="title != null and title != ''">-->
+<!--            and title like #{title}"%"-->
+<!--        </if>-->
+<!--        <if test="price != null and price != ''">-->
+<!--            and price >= #{price}-->
+<!--        </if>-->
+<!--    </select>-->
+<!--    <select id="selectByMultiConditionWithWhere" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book-->
+<!--        <where>-->
+<!--            <if test="title != null and title != ''">-->
+<!--               and title like #{title}"%"-->
+<!--            </if>-->
+<!--            <if test="price != null and title != ''">-->
+<!--                and price >= #{price}-->
+<!--            </if>-->
+<!--        </where>-->
+<!--    </select>-->
+<!--    <select id="selectByMultiConditionWithTrim" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book-->
+<!--        <trim prefix="where" suffixOverrides="and|or">-->
+<!--            <if test="title != null and title != ''">-->
+<!--                title like #{title}"%" and-->
+<!--            </if>-->
+<!--            <if test="author != null and author != ''">-->
+<!--                author = #{author} and-->
+<!--            </if>-->
+<!--            <if test="price != null and title != ''">-->
+<!--                price >= #{price}-->
+<!--            </if>-->
+<!--        </trim>-->
+<!--    </select>-->
+<!--    <update id="updateWithSet">-->
+<!--        update book-->
+<!--        <set>-->
+<!--            <if test="bookNum != null and bookNum != ''">book_num = #{bookNum},</if>-->
+<!--            <if test="title != null and title != ''">title = #{title},</if>-->
+<!--            <if test="author != null and author != ''">author = #{author},</if>-->
+<!--            <if test="price != null and price != ''">price = #{price},</if>-->
+<!--            <if test="publicationTime != null and publicationTime != ''">publication_time = #{publicationTime},</if>-->
+<!--        </set>-->
+<!--        where id = #{id}-->
+<!--    </update>-->
+<!--    <insert id="insertBook">-->
+<!--        insert into book (id, book_num,title, author, price, publication_time) values (#{id}, #{book_num}, #{title}, #{author} ,#{price},#{publication_time})-->
+<!--    </insert>-->
+<!--    <insert id="insertBook">-->
+<!--        &lt;!&ndash;#{} 里写的是POJO的属性名&ndash;&gt;-->
+<!--        insert into book (id, book_num,title, author, price, publication_time) values (#{id}, #{bookNum}, #{title}, #{author} ,#{price},#{publicationTime})-->
+<!--    </insert>-->
+<!--    <select id="selectWithChoose" resultType="com.mybatis.pojo.Book">-->
+<!--        select * from book-->
+<!--        <where>-->
+<!--            <choose>-->
+<!--                <when test="bookNum != null and bookNum != ''">-->
+<!--                    book_num = #{bookNum}-->
+<!--                </when>-->
+<!--                <when test="title != null and title != ''">-->
+<!--                    title like #{title}"%"-->
+<!--                </when>-->
+<!--                <otherwise>-->
+<!--                    price >= #{price}-->
+<!--                </otherwise>-->
+<!--            </choose>-->
+<!--        </where>-->
+<!--    </select>-->
+    <!--
+    collection：集合或数组
+    item：集合或数组中的元素
+    separator：分隔符
+    open：foreach标签中所有内容的开始
+    close：foreach标签中所有内容的结束
+    -->
+<!--    <delete id="deleteBatchByForeach">-->
+<!--        delete from book where id in-->
+<!--        <foreach collection="ids" item="id" separator="," open="(" close=")">-->
+<!--            #{id}-->
+<!--        </foreach>-->
+<!--    </delete>-->
+    <insert id="insertBatchByForeach">
+        insert into book values
+        <foreach collection="books" item="book" separator=",">
+            (null, #{book.bookNum}, #{book.title}, #{book.author}, #{book.price}, #{book.publicationTime})
+        </foreach>
+    </insert>
+    </mapper>

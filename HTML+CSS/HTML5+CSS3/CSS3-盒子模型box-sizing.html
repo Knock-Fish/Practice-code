@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            border: 10px solid red;
+            padding: 10px;
+            /* 盒子大小为 width + padding + border (以前默认) */
+            box-sizing: content-box;
+        }
+        p{
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            border: 10px solid red;
+            padding: 10px;
+            /* 盒子大小为 width */
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div>123</div>
+    <p>123</p>
+</body>
+</html>

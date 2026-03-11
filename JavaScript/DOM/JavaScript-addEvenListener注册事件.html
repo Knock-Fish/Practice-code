@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <button>1</button>
+    <script>
+        let btns = document.querySelectorAll('button');
+        // 同一个元素，同一个事件可以添加多个监听器
+        btns[0].addEventListener('click',function () {
+            alert('111')
+        });
+        btns[0].addEventListener('click',function () {
+            alert('222')
+        })
+    </script>
+</body>
+</html>
+
+
+

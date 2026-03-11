@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>62-JavaScript-递归函数</title>
+    <script>
+        /*
+        需求：要求用户输入一个密码，判断输入密码是否正确（正确密码是123456）；
+                如果密码正确，那么就打印输出“登录成功”；
+                如果不正确，那么要求用户重新再次输入密码
+        * */
+        /*let password = prompt('请输入密码');
+        while (password !== '123456') {
+            password = prompt('请重新输入密码');
+        }
+        alert('登录成功');*/
+
+        /*
+        1.什么是递归函数？
+        递归函数就是在函数中自己调用自己，达到一定循环的效果；
+        每次调用递归函数的时候都会开辟一个存储空间，所以性能不是很好；
+        * */
+        function login() {
+            let password = prompt('请输入密码');  // 123567  234567 123456
+            if (password !== '123456') {
+                login();
+            }
+            alert('登录成功');
+        }
+        login();
+    </script>
+</head>
+<body>
+
+</body>
+</html>

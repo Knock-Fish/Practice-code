@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>40-JavaScript-break关键字</title>
+    <script>
+        /*let num = 123;
+        switch (num) {
+            case 123:
+                console.log(123);
+                break;
+                console.log(break后面的语句);
+            case 124:
+                console.log(124);
+                break;
+            default:
+                console.log(other);
+        }*/
+        /*let password = prompt('请输入密码');
+        while (true) {
+            if (password !== '123456') {
+                password = prompt('请重新输入密码'); // 234
+            } else {
+                alert('登录成功');
+                break;
+            }
+        }*/
+        for (let i = 0; i < 5; i++) {
+            console.log("外面的循环结构" + i);
+            for (let j = 0; j < 5; j++) {
+                console.log("内部的循环结构" + j);
+                break;
+            }
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.break关键字作用是立即结束switch语句或者循环语句；
+2.如果在循环嵌套的结构中，break结束的是当前所在的循环结构；
+-->

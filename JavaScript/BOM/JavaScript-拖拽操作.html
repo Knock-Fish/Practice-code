@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    div{
+        float: left;
+        width: 200px;
+        height: 300px;
+        border: 2px solid blue;
+        margin-left: 10px;
+    }
+    p{
+        width: 100%;
+        height: 25px;
+        background-color: red;
+        text-align: center;
+    }
+</style>
+<body>
+    <div id="div1">
+        <p draggable="true">我是p标签</p>
+        <p draggable="true">我是p标签</p>
+        <p draggable="true">我是p标签</p>
+        <p draggable="true">我是p标签</p>
+        <p draggable="true">我是p标签</p>
+    </div>
+    <div id="div2"></div>
+
+    <script>
+        // 当源对象进入目标对象时
+        document.ondragenter=function(e){
+            console.log('目标对象被源对象拖动进入');
+            console.log(e.target);
+        };
+        // 当源对象悬停在目标对象上方时触发
+        document.ondragover=function(e){
+            console.log('源对象悬停在目标对象上方');
+        // 浏览器会默认阻止ondrop事件，想触发该事件则需要在ondragover事件中使用 return false 或者 e.preventDefault()
+            return false    
+        }
+
+    </script>
+</body>
+</html>

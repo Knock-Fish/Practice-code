@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="b38856d9-bc01-45f0-86af-5126cd646d63" name="Default Changelist" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="JavaScript File" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="2E0hpcX9LdUPljpQnCRTRL7XsWe" />
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="settings.editor.selected.configurable" value="preferences.editor" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="G:\JavaScript\21应用1班代码\demo" />
+      <recent name="G:\JavaScript\21应用1班代码" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="G:\JavaScript\21应用1班代码" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b38856d9-bc01-45f0-86af-5126cd646d63" name="Default Changelist" comment="" />
+      <created>1661738593390</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1661738593390</updated>
+      <workItem from="1661738596225" duration="3178000" />
+      <workItem from="1661859528049" duration="4332000" />
+      <workItem from="1661904193475" duration="4571000" />
+      <workItem from="1662077076230" duration="4501000" />
+      <workItem from="1662341957307" duration="4556000" />
+      <workItem from="1662509009957" duration="4581000" />
+      <workItem from="1662854657157" duration="4561000" />
+      <workItem from="1663113831757" duration="4953000" />
+      <workItem from="1663286959192" duration="4213000" />
+      <workItem from="1663551658136" duration="4555000" />
+      <workItem from="1663718746988" duration="4507000" />
+      <workItem from="1663891560318" duration="4033000" />
+      <workItem from="1664156403976" duration="4327000" />
+      <workItem from="1664323500929" duration="4513000" />
+      <workItem from="1664496340606" duration="4484000" />
+      <workItem from="1665273934218" duration="4506000" />
+      <workItem from="1665279569488" duration="5000" />
+      <workItem from="1665366030579" duration="4444000" />
+      <workItem from="1665533089030" duration="4456000" />
+      <workItem from="1665705937272" duration="4513000" />
+      <workItem from="1665970980441" duration="4316000" />
+      <workItem from="1666138519714" duration="3942000" />
+      <workItem from="1666311742150" duration="3372000" />
+      <workItem from="1666315674010" duration="246000" />
+      <workItem from="1666576539824" duration="3613000" />
+      <workItem from="1666743907833" duration="3206000" />
+      <workItem from="1666916139445" duration="3892000" />
+      <workItem from="1667180438355" duration="3356000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+</project>

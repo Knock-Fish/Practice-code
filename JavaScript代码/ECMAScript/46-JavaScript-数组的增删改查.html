@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>46-JavaScript-数组的增删改查</title>
+    <script>
+        let arr = ['a', 'b', 'c'];
+        // 1.需求：获取数组中索引为1的那个数据（查）
+        // console.log(arr[1]);
+
+        // 2.需求：将索引为1的数据修改为'd'(改)
+        // arr[1] = 'd';
+        // console.log(arr);
+
+        // 3.需求：将索引为1的数据修改为d,索引为2的数据修改为e(改)
+        // arr[1] = 'd';
+        // arr[2] = 'e';
+        // 参数1：从什么位置（索引号）开始
+        // 参数2：需要替换几个元素
+        // 参数3开始：替换的新的内容
+        // arr.splice(1, 2, 'd', 'e');
+        // console.log(arr);
+
+        // 4.需求：要求在数组的最后新增一条数据（增）
+        // arr[arr.length] = 'd';
+        // 可以通过push方法往数组的最后面新增一个元素或者多个元素；
+        // arr.push('d');
+        // arr.push('d', 'e');
+        // console.log(arr);
+
+        // 5.需求：要求在数组的最前面新增一条数据（增）
+        // arr[-1] = 'd';\
+        // 可以通过unshift方法往数组的最前面新增一个元素或者多个元素；
+        // arr.unshift('d');
+        // arr.unshift('d', 'e');
+        // console.log(arr);
+
+        // 6.需求：要求删除数组中最后一条数据（删）
+        // arr.length = arr.length - 1;
+        // 可以通过pop方法来删除数组最后一条数据，并且会将删除这个元素通过参数的方式返回给我们
+        // let res = arr.pop();
+        // console.log(res);
+
+        // 7.需求：要求删除数组中最前面的元素（删）
+        // let res = arr.shift();
+        // console.log(arr, res);
+
+        // 8.需求：要求删除索引为1的那个元素；（删）
+        // 参数1：从什么位置（索引号）开始
+        // 参数2：删除多少个元素
+        arr.splice(1, 1);
+        console.log(arr);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

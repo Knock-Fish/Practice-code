@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    body{
+        /* 透视 */
+        perspective: 300px;
+    }
+    .box{
+        position: relative;
+        width: 200px;
+        height: 200px;
+        margin: 150px auto;
+        /* 过渡 */
+        transition: all 2s;
+        /* 子元素开启立体空间 */
+        transform-style: preserve-3d;
+    }
+    .box:hover{
+        /* 鼠标经过沿着y轴正方向旋转75度 */
+        transform: rotateY(75deg);
+    }
+    .box div{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: blue;
+    }
+    .box div:last-child{
+        background-color: red;
+        /* box里面最后一个子盒子沿着x轴正方向旋转60度 */
+        transform: rotateX(60deg);
+    }
+</style>
+<body>
+    <div class="box">
+        <div></div>
+        <div></div>
+    </div>
+</body>
+</html>

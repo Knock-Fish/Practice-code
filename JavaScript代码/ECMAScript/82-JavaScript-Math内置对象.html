@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>82-JavaScript-Math内置对象</title>
+    <script>
+        // 向下取整
+        let num = 3.9;
+        let value = Math.floor(num);
+        console.log(value);
+
+        // 向上取整
+        let num1 = 3.9;
+        let value1 = Math.ceil(num1);
+        console.log(value1);
+
+        // 四舍五入
+        let num2 = 3.4;
+        let value2 = Math.round(num2);
+        console.log(value2);
+
+        // 绝对值
+        let num3 = -1;
+        let value3 = Math.abs(num3);
+        console.log(value3);
+
+        // 随机值
+        let value4 = Math.random(); // 获取0-1之间的随机数
+        console.log(value4);
+
+        // 需求：要求生成一个0-10之间的整数
+        function getRandomInt(min, max) {
+            min = Math.ceil(min);
+            max = Math.floor(max);
+            return Math.floor(Math.random() * (max - min + 1)) + min; //含最大值，含最小值
+        }
+
+        console.log(getRandomInt(0, 10));
+    </script>
+</head>
+<body>
+
+</body>
+</html>

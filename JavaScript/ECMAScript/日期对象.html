@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+     // 日期对象
+   // let date = new Date();   // 如果没有参数，则返回系统的当前时间
+   // console.log(date);
+
+  /* // 获取年份
+   let year = date.getFullYear();
+   console.log(year);
+
+   // 获取月份
+   let month = date.getMonth() + 1;
+   console.log(month);
+
+   // 获取天数
+   let day = date.getDate();
+   console.log(day);
+
+   // 获取小时
+   let hours = date.getHours();
+   console.log(hours);
+
+   // 获取分钟
+   let minutes = date.getMinutes();
+   console.log(minutes);
+
+   // 获取秒钟
+   let seconds = date.getSeconds();
+   console.log(seconds);*/
+
+
+
+       /*//获取Date总的毫秒，不是当前系统的毫秒数，而是距离1970年1月1号过了多少毫秒数
+       let date = new Date();
+       // valueOf()
+       console.log(date.valueOf());
+       // getTime()
+       console.log(date.getTime());
+       // 简单的写法（最常用的写法）
+       let date1 = +new Date(); // +new Date() 返回的就是总的毫秒数
+       console.log(date1);
+       // H5 新增 获取总的毫秒数
+       console.log(Date.now()); // 现在距离过去总的毫秒数*/
+
+       function getDate() {
+           let date = new Date();
+           // 获取当年
+           let year = date.getFullYear();
+           // 获取当月
+           let month = date.getMonth();
+           // 获取当日
+           let dates = date.getDate();
+           // 获取小时
+           let h = date.getHours();
+           // 获取的小时不足两位数则前面补零
+           h = h < 10 ? '0' + h : h;
+           // 获取分钟
+           let m = date.getMinutes();
+           // 获取的分钟不足两位数则前面补零
+           m = m < 10 ? '0' + m : m;
+           // 获取秒数
+           let s = date.getSeconds();
+           // 获取的秒数不足两位数则前面补零
+           h = s < 10 ? '0' + s : s;
+           let arr = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+           // 获取日期
+           let day = date.getDay();
+           return '今天是:' + year + '年' + month + '月' + dates + '日' + arr[day] + h + ':' + m + ':' + s;
+       }
+
+     console.log(getDate());
+
+</script>
+</body>
+</html>

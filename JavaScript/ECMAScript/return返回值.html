@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    // 函数的返回格式
+    // function 函数名() {
+    //     return 需要返回的结果;
+    // }
+    // 函数名();
+    /* function getResult() {
+         return 123;
+     }
+     console.log(getResult());   // 123
+
+     function getStr(str) {
+         return str;
+     }
+     console.log(getStr('hello world')); // hello world
+
+     function getSum(num1, num2) {
+         return num1 + num2;
+     }
+     console.log(getSum(1, 2));  // 3*/
+
+
+
+    /*
+        // return 终止函数
+            function getSum(num1, num2){
+                return num1 + num2; // return 后面的代码不会被执行
+                alert('警示框');
+            }
+            console.log(getSum(1, 2));
+
+        //  return 只能返回一个值，如果用逗号隔开多个值，以最后一个为准
+            function fn(num1, num2) {
+                return num1, num2; // 返回的结果是最后一个值
+            }
+            console.log(fn(1, 2));
+
+        // 求任意两个数的 加减乘除结果
+            function getResult(num1,num2) {
+                return [num1 + num2, num1 - num2, num1 * num2, num1 / num2];
+            }
+            let re = getResult(1, 2);   // 返回的是一个数组
+            console.log(re); // [3, -1, 2, 0.5]
+    */
+
+
+    // 函数如果有return 则返回的是 return 后面的值，如果函数没有 return，则返回undefined
+            function sum1() {
+                return 123;
+            }
+            console.log(sum1()); // 返回 123
+
+            function sum2() {
+
+            }
+            console.log(sum2()); // 函数返回的结果是 undefined
+
+</script>
+</body>
+</html>

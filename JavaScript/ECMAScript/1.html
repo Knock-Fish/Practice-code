@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div{
+        width: 100px;
+        height: 100px;
+        background-color:pink;
+    }
+</style>
+<body>
+    <!-- class类名 -->
+    <div class="box">李四</div>
+    <div id="box"></div>
+</body>
+<script>
+    let div = document.querySelector(".box");
+    let divo = document.querySelector("#box");
+    div.addEventListener('click',function(){
+        alert('张三')
+    })
+</script>
+</html>

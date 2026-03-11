@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        .father{
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+        }
+        .son{
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+<div class="father">
+    <div class="son"></div>
+</div>
+    <script>
+        let father = document.querySelector('.father');
+        let son = document.querySelector('.son');
+        // offsetParent 返回带有定位的父级，否则返回body
+        console.log(son.offsetParent);
+        console.log(father.offsetParent);
+    </script>
+</body>
+</html>

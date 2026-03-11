@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            border: 10px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    <script>
+        let div = document.querySelector('div');
+        console.log('上边框大小：',div.clientTop);
+        console.log('左边框大小:',div.clientLeft);
+        console.log('盒子的宽度:',div.clientWidth);
+        console.log('盒子的高度：',div.clientHeight);
+    </script>
+</body>
+</html>

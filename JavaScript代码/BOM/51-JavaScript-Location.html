@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>51-JavaScript-Location</title>
+</head>
+<body>
+<button id="btn1">获取</button>
+<button id="btn2">设置</button>
+<button id="btn3">刷新</button>
+<button id="btn4">强制刷新</button>
+<script>
+    // Location:  代表浏览器地址栏的信息, 通过Location我们就能设置或者获取当前地址信息
+    let btn1 = document.querySelector('#btn1');
+    let btn2 = document.querySelector('#btn2');
+    let btn3 = document.querySelector('#btn3');
+    let btn4 = document.querySelector('#btn4');
+    // 1.获取地址栏的信息
+    btn1.onclick = function () {
+        console.log(window.location.href);
+        console.log(window.location);
+    };
+    // 2.设置地址栏的信息
+    btn2.onclick = function () {
+        window.location.href = 'http://www.baidu.com';
+    };
+    // 3.重新加载当前界面
+    btn3.onclick = function () {
+        window.location.reload();
+    };
+    // 4.强制刷新当前界面
+    btn4.onclick = function () {
+        window.location.reload(true);
+    }
+</script>
+</body>
+</html>

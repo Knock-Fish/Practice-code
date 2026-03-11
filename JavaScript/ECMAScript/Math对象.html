@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    // 圆周率
+    console.log(Math.PI);   // 3.141592653589793
+
+    // 向下取整
+    console.log(Math.floor(3.9));     // 3
+
+    // 向上取整
+    console.log(Math.ceil(3.9));    // 4
+
+    // 四舍五入
+    console.log(Math.round(3.6));    // 4
+    console.log(Math.round(3.5));    // 4 (.5会往大的取)
+
+    // 绝对值
+    console.log(Math.abs(-1));    // 1
+    console.log(Math.abs('-1'));    // 隐式转换 会把字符串型 -1 转换为数字型
+    console.log(Math.abs('字符'));    // NaN
+
+    // 随机数 random()返回一个随机的小数
+    console.log(Math.random());
+
+    // 生成一个 0-10 之间的整数
+    function getRandomInt(min,max) {
+        min = Math.ceil(min);
+        max = Math.floor(max);
+        return Math.floor(Math.random() * (max - min +1)) + min; // 含最大值，含最小值
+    }
+    console.log(getRandomInt(0, 10));
+
+</script>
+</body>
+</html>

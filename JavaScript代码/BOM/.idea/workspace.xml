@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="eebc13bf-3988-47f4-b55f-ef0abbcccd4b" name="Default Changelist" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="ProjectId" id="20LumdpcRGMfMBl8ka1FQqlw1Qz" />
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../../HTML+CSS/移动端" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="H:\南洋工作\Javascript\BOM\BOM和特效" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eebc13bf-3988-47f4-b55f-ef0abbcccd4b" name="Default Changelist" comment="" />
+      <created>1635836349213</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1635836349213</updated>
+      <workItem from="1635836351551" duration="13492000" />
+      <workItem from="1669595345840" duration="341000" />
+      <workItem from="1669597539024" duration="636000" />
+      <workItem from="1669601882169" duration="2238000" />
+      <workItem from="1669767435637" duration="3866000" />
+      <workItem from="1669771908351" duration="70000" />
+      <workItem from="1669937305519" duration="73000" />
+      <workItem from="1669939455071" duration="4502000" />
+      <workItem from="1670204472536" duration="4741000" />
+      <workItem from="1670371523538" duration="4373000" />
+      <workItem from="1670542172007" duration="128000" />
+      <workItem from="1670544303523" duration="4508000" />
+      <workItem from="1676350755694" duration="1994000" />
+      <workItem from="1676439267825" duration="62000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+</project>

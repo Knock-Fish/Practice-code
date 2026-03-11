@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+        /*
+        需求：有两个变量，要求至少使用两种方法实现两个变量中保存数据的交换
+        * */
+        let a = 10;
+        let b = 6;
+        /*let temp;
+        temp = a;  // 10
+        a = b;    // 6
+        b = temp;
+        console.log(a, b);*/
+
+        /*a = a + b;  // 16
+        b = a - b;  // 10
+        a = a - b;  // 6*/
+
+        let temp;
+        temp = a + b;
+        a = temp - b;
+        b = temp - a;
+
+       /* let temp =a;
+        a=b;
+        b=temp;
+        console.log('a='+a);
+        console.log('b='+b);*/
+    </script>
+
+</head>
+<body>
+
+</body>
+</html>

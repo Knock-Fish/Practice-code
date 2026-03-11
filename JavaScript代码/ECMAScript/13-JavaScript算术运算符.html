@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>13-JavaScript算术运算符</title>
+    <script>
+        // let res = 1 + 1;
+        // let num1 = 1, num2 = 2;
+        // let res = num1 + num2;
+        // let res = num1 + 3;
+        // let res = num1 - 3;
+        // let res = num1 * 3;
+        // let res = 9 / 3;
+        // let res = 9 + 3 * 3;
+        // let res = 10 % 3;
+        // let res = 1 + true;
+        // let res = 1 + null;
+        // let res = 1 + NaN;
+        // let res = 1 + '123'; // let res = '1' + '123';
+        // let res = 5 % 2;
+        // let res = 1 % 2;
+        // let res = 1 % 0;
+        // let res = 5 % -2;
+        let res = -5 % 2;
+        console.log(res);
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+1.什么是算术运算符？
++ - * / %
+
+2.算术运算符的优先级和结合性
+* / 优先级高于 + -
+无论是+ - * / 都是左结合性（从左往右计算）
+
+3.注意点：
+3.1 任何非数值类型的数据参与加减乘除运算的时候都会先自动转化为数值类型之后，然后参与运算；
+3.2 任何数据和字符串相加，那么会将数据先转化为字符串之后再相加；
+3.3 取余的注意点：
+    格式 m%n = 余数
+    如果 m>n,那么久正常取余；
+    如果m< n,那么余数是m；
+    如果n=0，那么结果是NaN
+    取余运算结果的正负性，取决于m而不是n
+-->

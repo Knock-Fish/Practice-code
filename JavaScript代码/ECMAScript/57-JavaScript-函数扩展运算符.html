@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>57-JavaScript-函数扩展运算符</title>
+    <script>
+        // ...
+        // let [a, ...b] = [1, 2, 3];
+        // console.log(b);     // [2,3]
+        let arr1 = [1, 2];
+        let arr2 = [3, 4];
+        let arr = [...arr1, ...arr2];
+        console.log(arr);   //  [1, 2, 3, 4]
+
+        // 扩展运算符在函数形参列表中的作用：也就是将传入的所有的实参打包到一个数组中赋值给扩展运算符后面的形参；
+        // function getSum(...arr) { // ...arr = 10,20,30,40
+        //     let sum = 0;
+        //     for (let i = 0; i < arr.length; i++) {
+        //         sum += arr[i];
+        //     }
+        //     return sum;
+        // }
+        // let res = getSum(10, 20, 30, 40);
+        // console.log(res);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

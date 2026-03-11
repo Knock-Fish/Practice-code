@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>74-JavaScript-继承性</title>
+    <script>
+        /*
+        1.ES6之前的继承
+        1.1 在子类中通过apply/call方法借助父类的构造函数
+        1.2 将子类的原型对象设置为父类的实例对象
+        * */
+        /*function Person(myName, myAge) {
+            // 实例属性
+            this.name = myName;
+            this.age = myAge;
+            // 实例方法
+            this.say = function () {
+                console.log('hello world');
+            };
+        }
+        function Student(myName, myAge, myScore) {
+            // 1.这个Student子类中继承父类中的属性和方法
+            // 1.1 在子类中通过apply/call方法借助父类的构造函数
+            Person.call(this, myName, myAge);
+            this.score = myScore;
+            this.study = function () {
+                console.log('学习');
+            }
+        }
+        Student.prototype = new Person();
+        Student.prototype.constructor = Student;
+        let student = new Student('zs', 16, 100);
+        console.log(student.name, student.age);
+        student.say();
+        console.log(student.score);
+        student.study();*/
+
+        /*
+        2.ES6之后的继承
+        2.1 在子类名称的后面通过extends并且指定父类的名称
+        2.2 在子类的constructor构造函数中通过super方法借助父类的构造函数
+        * */
+        class Person {
+            constructor (myName, myAge) {
+                this.name = myName;
+                this.age = myAge;
+            }
+            // 实例方法
+            say () {
+                console.log('hello world');
+            }
+        }
+        class Student extends Person{
+            constructor (myName, myAge, myScore) {
+                super(myName, myAge);
+                this.score = myScore
+            }
+            study () {
+                console.log('学习');
+            }
+        }
+        let student = new Student('zs', 16, 100);
+        console.log(student.name, student.age, student.score);
+        student.say();
+        student.study();
+    </script>
+</head>
+<body>
+
+</body>
+</html>

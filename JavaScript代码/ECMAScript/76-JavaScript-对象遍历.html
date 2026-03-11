@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>76-JavaScript-对象遍历</title>
+    <script>
+        /*function Person(myName, myAge) {
+            this.name = myName;
+            this.age = myAge;
+            this.say = function () {
+                console.log('hello world');
+            }
+        }
+        let person = new Person('zs', 33);
+        console.log(person);*/
+
+        class Person {
+            constructor (myName, myAge) {
+                this.name = myName;
+                this.age = myAge;
+                this.test = function () {
+                    console.log('test');
+                }
+            }
+            // 直接定义在Person这个类中的方法是保存在原型对象中的；
+            say () {
+                console.log('hello world');
+            }
+        }
+        let person = new Person('zs', 33);
+        console.log(person);
+
+        // for in 一般是用来遍历无序的一些数据；所以对象是使用for in来遍历；
+        for (let key in person) {
+            console.log(key);
+            // 注意点：以下代码的含义是取出person对象中名称叫做key的属性和方法
+            // console.log(person.key);
+            console.log(person[key]);
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

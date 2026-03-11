@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<style>
+    div{
+        display: flex;
+        width: 60%;
+        height: 300px;
+        background-color: skyblue;
+    }
+    div span{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        margin-right: 5px;
+    }
+    div span:nth-child(3){
+        /*指定单个项目，可覆盖align-items属性*/
+        align-self: flex-end;
+    }
+</style>    
+<body>  
+<div>
+    <span>1</span>
+    <span>2</span>
+    <span>3</span>
+</div>
+</body>
+</html>

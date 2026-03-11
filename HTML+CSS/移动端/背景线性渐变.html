@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+    <style>
+        div{
+            width: 400px;
+            height: 200px;
+            margin-bottom: 10px;
+        }
+        
+        div:nth-child(1){
+            /*背景渐变必须添加浏览器私有前缀*/
+            /*起始方向如果省略就默认从上往下*/
+            /* background: -webkit-linear-gradient(red,blue); */
+            /* background-image: linear-gradient(red,blue,yellow); */
+
+        }
+        div:nth-child(2){
+            /*从左到右*/
+            background: -webkit-linear-gradient(left,red,blue,yellow);
+        }
+        div:nth-child(3){
+            /*从左上角的对角线*/
+            background: -webkit-linear-gradient(top left,red,blue);
+        }
+
+    </style>
+<body>
+    <div></div>
+    <div></div>
+    <div></div>
+</body>
+</html>
+

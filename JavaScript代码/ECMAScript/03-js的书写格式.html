@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>03-js的书写格式</title>
+    <style>
+        div {
+            color: red;
+        }
+    </style>
+    <!--    <link rel="stylesheet" href="css/demo.css">-->
+    <!--<script>
+        // alert('js')
+        window.onload = function () {
+            var one = document.querySelector('.one');
+            var text = one.innerHTML;
+            alert(text)
+        }
+    </script>-->
+<!--    <script src="js/demo.js"></script>-->
+</head>
+<body>
+<!--<div style="color: red;">css</div>-->
+<!--<div onclick="alert('js')">css</div>-->
+<div class="one">javascript注意点</div>
+<!--<script>
+    // alert('js')
+    var one = document.querySelector('.one');
+    var text = one.innerHTML;
+    alert(text)
+</script>-->
+<script src="js/demo.js"></script>
+</body>
+</html>
+<!--
+ctrl + X 直接剪切
+ctrl + D 快速复制
+ctrl + Z 撤回
+alt + insert
+ctrl + / 单行注释
+ctrl + shift + / 多行注释
+
+如果html文件和css/js文件在同一级目录的时候，那么我们可以直接引入css/js的文件名
+可以通过 / 来依次去查找下一级目录
+可以通过 ../ 来依次查找上一级目录
+
+1.css的书写格式
+1.1 行内样式：写在标签的内部
+1.2 内嵌样式：在head标签中添加一个style标签对，然后在style标签对中编写css样式
+1.3 外链样式：写在一个单独的.css文件中，然后在通过link标签的href属性来将当前的css文件引入进来
+
+2.javascript的书写格式
+2.1 行内样式：写在标签的内部
+2.2 内嵌样式：在head标签中添加一个script标签对，然后在script标签对中编写js代码
+2.3 外链样式：写在一个单独的.js文件中，然后在通过script标签的src属性来将当前的js文件引入进来
+
+3.javascript书写格式注意点：
+3.1 不推荐直接将javascript代码写在标签内部的；
+3.2 默认情况下浏览器会自上而下解析网页，所以如果javascript代码写在一对head标签中，
+    并且我们需要通过javascript获取界面中的元素，那么不能够直接书写javascript代码，否则无效；
+3.2.1 如果想将javascript代码写在head标签对中，并且通过javascript获取界面中的元素，
+    那么必须加上window.onload = function () {操作界面元素的javascript}
+    含义就是等页面中的内容加载完毕之后再来执行{}里面的代码
+3.2.2 由于浏览器是自上而下的依次来解析代码的，所提如果想通过javascript来获取界面中的元素，
+那么只需要等界面中的元素先加载完毕之后再操作即可，所以我们可以将javascript代码写在body结束标签的前面；
+-->

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>banner</title>
+  <script>
+    // console.log(window.devicePixelRatio);
+    let scale = 1.0 / parseInt(window.devicePixelRatio);
+    let text = `<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=${scale}, maximum-scale=${scale}, minimum-scale=${scale}">`;
+    document.write(text);
+    document.documentElement.style.fontSize = window.innerWidth / 7.5 + 'px';
+  </script>
+  <link rel="stylesheet" href="css/swiper.css">
+  <link rel="stylesheet/less" href="css/index.less">
+  <script src="js/swiper.js"></script>
+  <script src="js/less.js"></script>
+  <script src="js/axios.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</head>
+<body>
+<div class="swiper-container">
+  <div class="swiper-wrapper">
+    <!--<div class="swiper-slide">
+      <img src="" alt="">
+      <span>广告</span>
+    </div>
+    <div class="swiper-slide">Slide 2</div>
+    <div class="swiper-slide">Slide 3</div>-->
+  </div>
+  <!-- 如果需要分页器 -->
+  <div class="swiper-pagination"></div>
+
+  <!-- 如果需要导航按钮 -->
+<!--  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>-->
+
+  <!-- 如果需要滚动条 -->
+<!--  <div class="swiper-scrollbar"></div>-->
+</div>
+</body>
+</html>

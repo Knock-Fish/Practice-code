@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div class="box">盒子1</div>
+<div class="box">盒子2</div>
+<div id="nav">
+    <ul>
+        <li>首页</li>
+        <li>内容</li>
+    </ul>
+</div>
+<script>
+    // querySelector 返回指定选择器的 第一个元素对象
+    let firstBox = document.querySelector('.box');  //加( . ) 表示是 类选择器
+    console.log(firstBox);
+
+    let nav = document.querySelector('#nav');   // 加( # ) 表示是 ID选择器
+    console.log(nav);
+
+    let li = document.querySelector('li');  // 标签选择器不需要加任何符号
+    console.log(li);
+</script>
+</body>
+</html>

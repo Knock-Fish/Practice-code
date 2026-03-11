@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>11-JavaScript-图片展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        div {
+            width: 670px;
+            height: 360px;
+            border: 1px solid #000;
+            margin: 100px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+        }
+        ul>li>img {
+            width: 120px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <img src="images/ad1.jpg" alt="">
+    <ul>
+        <li><img src="images/ad1.jpg" alt=""></li>
+        <li><img src="images/ad2.jpg" alt=""></li>
+        <li><img src="images/ad3.jpg" alt=""></li>
+        <li><img src="images/ad4.jpg" alt=""></li>
+        <li><img src="images/ad5.jpg" alt=""></li>
+    </ul>
+</div>
+</body>
+<script>
+    let oImgs = document.querySelectorAll('ul img');
+    let bigImg = document.querySelector('div>img');
+    for (let img of oImgs) {
+        img.onclick = change;
+    }
+    function change() {
+        bigImg.src = this.src;
+    }
+</script>
+</html>

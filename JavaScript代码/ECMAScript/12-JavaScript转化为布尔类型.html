@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>12-JavaScript转化为布尔类型</title>
+    <script>
+        // 如果字符串中有数据，那么就转化为true
+        // let value = '123';
+        // let value = '';
+        // 只有取值为0和NaN的时候才会转化为false
+        // let value = 123;
+        // let value = 0;
+        // let value = NaN;
+        // 当取值为undefined和null的时候转换的结果是false
+        // let value = undefined;
+        let value = null;
+        console.log(value);
+        console.log(typeof value);
+        let res = Boolean(value);
+        console.log(res);
+        console.log(typeof res);
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!--
+只需要调用Boolean(常量or变量)
+
+-->

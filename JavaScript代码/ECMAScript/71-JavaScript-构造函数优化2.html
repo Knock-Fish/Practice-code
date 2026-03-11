@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>71-JavaScript-构造函数优化2</title>
+    <script>
+        function Person(myName, myAge) {
+            this.name = myName;
+            this.age = myAge;
+            this.say = function () {
+                console.log('hi');
+            }
+        }
+        Person.prototype = {
+            currentType: '人',
+              say: function () {
+                  console.log('hello world');
+              }
+        };
+        let person1 = new Person('zs', 33);
+        person1.say();
+        console.log(person1.currentType);
+        let person2 = new Person('ls', 44);
+        person2.say();
+        console.log(person2.currentType);
+        console.log(person1.say === person2.say);  // true
+        /*
+        1.prototype特点
+        1.1 存储在prototype中的方法可以被对应构造函数创建出来的所有对象共享、调用；
+        1.2 prototype不仅可以存储方法，然后还可以存储属性；
+        1.3 如果prototype对象保存了和构造函数中同名的方法，name对象在访问这个同名方法的时候执行的是构造函数中的方法；
+
+        2.prototype应用场景：
+        prototype中一般用于保存所有对象都相同的一些属性和方法，因为只占用一块内存空间，
+        如果是对象特有的属性和方法，那么应该保存到构造函数中；
+        * */
+
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>

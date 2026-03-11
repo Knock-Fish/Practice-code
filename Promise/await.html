@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        async function main(){
+            const p = new Promise((resolve, reject) => {
+                // resolve('OK')
+                reject('Error')
+            })
+            // 1、右侧为 promise
+            /*let res = await p;
+            console.log(res)*/
+
+            // 2、右侧为其他类型的数据
+            /*let res = await 10;
+            console.log(res)*/
+
+            // 3、右侧为其他类型的数据
+            try{
+            let res = await p;
+            }catch(e){
+                console.log(e)
+            }  
+        }
+        main();
+
+    </script>
+</body>
+
+</html>

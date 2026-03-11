@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jQuery/jQuery.js"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 1200px;
+        }
+        .box{
+            width: 1200px;
+            height: 500px;
+            margin: 400px auto;
+            background: skyblue;
+        }
+        .back{
+            display: none;
+            position: fixed;
+            top: 600px;
+            right: 50px;
+            width: 40px;
+            height: 40px;
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="back">返回顶部</div>
+
+    <script>
+        $(function(){
+            // 盒子顶部top为0时显示back
+            let boxTop = $(".box").offset().top;
+            $(window).scroll(function(){
+                if ($(document).scrollTop() >= boxTop){
+                    $('.back').fadeIn();
+                }else{
+                    $('.back').fadeOut();
+                }
+            })
+            // 点击返回顶部
+            $('.back').click(function(){
+                $('body,html').animate({
+                    scrollTop:0
+                })
+            })
+        })
+    </script>
+</body>
+</html>

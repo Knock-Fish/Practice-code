@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <div class="one"></div>
+    <div class="two"></div>
+    <p>
+        我是p标签
+        <span>我是span标签</span>
+    </p>
+    <script>
+        let oDiv1 = document.querySelector('.one');
+        let oDiv2 = document.querySelector('.two');
+        //innerText不识别html标签，去除空格和换行
+        oDiv1.innerText = '<strong>我是一个盒子</strong>123';
+        
+        //innerHTML识别html标签，保留空格和换行
+        oDiv2.innerHTML = '<strong>我是一个盒子</strong>123';
+
+        //innerText和innerHTML是可读写的，可以获取元素里面的内容
+        let oP = document.querySelector('p');
+        console.log('innerText获取的：' + oP.innerText);  // 只能获取内容
+        console.log('innerHTML获取的：' + oP.innerHTML);  // 能获取内容、标签、换行和空格
+    </script>
+</body>
+</html>
+
+
